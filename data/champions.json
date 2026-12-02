@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01 02:07 UTC",
+  "generated_at": "2026-12-02 02:35 UTC",
   "stats": {
-    "total": 123,
-    "scored": 121,
+    "total": 114,
+    "scored": 113,
     "pending": 0,
     "from_x": 2
   },
@@ -30,14 +30,14 @@
         "ui",
         "webui"
       ],
-      "stars": 159910,
-      "forks": 23199,
-      "open_issues": 217,
+      "stars": 160002,
+      "forks": 23211,
+      "open_issues": 257,
       "license": "Other",
       "homepage": "https://openwebui.com",
       "archived": 0,
       "created_at": "2023-10-06T22:08:27Z",
-      "pushed_at": "2026-12-01T00:38:57Z",
+      "pushed_at": "2026-12-02T00:36:31Z",
       "category": "llm-tools",
       "score": 100.0,
       "breakdown": {
@@ -58,8 +58,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.3525765,
-      "enriched_at": 1796090780.1680887,
+      "first_seen": 1796178774.645702,
+      "enriched_at": 1796178849.3775513,
       "error": null
     },
     {
@@ -86,9 +86,9 @@
         "web-crawling",
         "web-scraping"
       ],
-      "stars": 88197,
-      "forks": 9207,
-      "open_issues": 372,
+      "stars": 88317,
+      "forks": 9224,
+      "open_issues": 369,
       "license": "Apache-2.0",
       "homepage": "https://crawl4ai.com/signin/?ref=github-about",
       "archived": 0,
@@ -114,8 +114,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.3533094,
-      "enriched_at": 1796090780.9592252,
+      "first_seen": 1796178774.6479642,
+      "enriched_at": 1796178850.6843836,
       "error": null
     },
     {
@@ -145,14 +145,14 @@
         "trade",
         "trading"
       ],
-      "stars": 45049,
-      "forks": 9017,
-      "open_issues": 823,
+      "stars": 45057,
+      "forks": 9021,
+      "open_issues": 825,
       "license": "MIT",
       "homepage": "https://docs.ccxt.com",
       "archived": 0,
       "created_at": "2017-05-14T15:41:56Z",
-      "pushed_at": "2026-11-30T14:46:53Z",
+      "pushed_at": "2026-12-01T06:39:32Z",
       "category": "apis",
       "score": 98.2,
       "breakdown": {
@@ -173,110 +173,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.3660948,
-      "enriched_at": 1796090795.881795,
-      "error": null
-    },
-    {
-      "full_name": "vercel/next.js",
-      "display_name": "vercel/next.js",
-      "url": "https://github.com/vercel/next.js",
-      "description": "The React Framework",
-      "language": "JavaScript",
-      "topics": [
-        "blog",
-        "browser",
-        "compiler",
-        "components",
-        "hybrid",
-        "nextjs",
-        "node",
-        "react",
-        "server-rendering",
-        "ssg",
-        "static",
-        "static-site-generator",
-        "universal",
-        "vercel"
-      ],
-      "stars": 143863,
-      "forks": 32655,
-      "open_issues": 4146,
-      "license": "MIT",
-      "homepage": "https://nextjs.org",
-      "archived": 0,
-      "created_at": "2016-10-05T23:32:51Z",
-      "pushed_at": "2026-12-01T01:42:44Z",
-      "category": "web-dev",
-      "score": 95.0,
-      "breakdown": {
-        "popularity": 25.0,
-        "freshness": 20.0,
-        "maintenance": 15.0,
-        "community": 10.0,
-        "docs": 15.0,
-        "one_click": 10.0
-      },
-      "verdict": "\ud83d\udc51 Legendary",
-      "flags": [
-        "\ud83d\ude80 One-click ready",
-        "\u2705 Actively maintained",
-        "\ud83d\udcdc MIT licensed",
-        "\ud83c\udf31 Beginner friendly"
-      ],
-      "status": "scored",
-      "source": "ingest",
-      "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.355197,
-      "enriched_at": 1796090783.1252444,
-      "error": null
-    },
-    {
-      "full_name": "pytorch/pytorch",
-      "display_name": "pytorch/pytorch",
-      "url": "https://github.com/pytorch/pytorch",
-      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "language": "Python",
-      "topics": [
-        "autograd",
-        "deep-learning",
-        "gpu",
-        "machine-learning",
-        "neural-network",
-        "numpy",
-        "python",
-        "tensor"
-      ],
-      "stars": 105808,
-      "forks": 30641,
-      "open_issues": 18772,
-      "license": "Other",
-      "homepage": "https://pytorch.org",
-      "archived": 0,
-      "created_at": "2016-08-13T05:26:41Z",
-      "pushed_at": "2026-12-01T02:03:58Z",
-      "category": "data-ml",
-      "score": 95.0,
-      "breakdown": {
-        "popularity": 25.0,
-        "freshness": 20.0,
-        "maintenance": 10.0,
-        "community": 10.0,
-        "docs": 15.0,
-        "one_click": 15.0
-      },
-      "verdict": "\ud83d\udc51 Legendary",
-      "flags": [
-        "\ud83d\ude80 One-click ready",
-        "\u2705 Actively maintained",
-        "\ud83d\udcdc Other licensed",
-        "\ud83c\udf31 Beginner friendly"
-      ],
-      "status": "scored",
-      "source": "ingest",
-      "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.3573558,
-      "enriched_at": 1796090786.4267445,
+      "first_seen": 1796178774.6836672,
+      "enriched_at": 1796178872.6973584,
       "error": null
     },
     {
@@ -307,21 +205,21 @@
         "xiaohongshu",
         "youtube-shorts"
       ],
-      "stars": 19489,
-      "forks": 2783,
-      "open_issues": 23,
+      "stars": 20258,
+      "forks": 2885,
+      "open_issues": 22,
       "license": "MIT",
       "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
       "archived": 0,
       "created_at": "2025-07-08T04:51:15Z",
-      "pushed_at": "2026-12-01T02:06:26Z",
+      "pushed_at": "2026-12-01T13:41:23Z",
       "category": "ai-media",
-      "score": 95.0,
+      "score": 95.2,
       "breakdown": {
-        "popularity": 21.4,
+        "popularity": 21.5,
         "freshness": 20.0,
         "maintenance": 15.0,
-        "community": 8.6,
+        "community": 8.7,
         "docs": 15.0,
         "one_click": 15.0
       },
@@ -335,8 +233,110 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1796090757.7799938,
-      "enriched_at": 1796090810.1406195,
+      "first_seen": 1796178819.2573164,
+      "enriched_at": 1796178894.807804,
+      "error": null
+    },
+    {
+      "full_name": "vercel/next.js",
+      "display_name": "vercel/next.js",
+      "url": "https://github.com/vercel/next.js",
+      "description": "The React Framework",
+      "language": "JavaScript",
+      "topics": [
+        "blog",
+        "browser",
+        "compiler",
+        "components",
+        "hybrid",
+        "nextjs",
+        "node",
+        "react",
+        "server-rendering",
+        "ssg",
+        "static",
+        "static-site-generator",
+        "universal",
+        "vercel"
+      ],
+      "stars": 143906,
+      "forks": 32666,
+      "open_issues": 4150,
+      "license": "MIT",
+      "homepage": "https://nextjs.org",
+      "archived": 0,
+      "created_at": "2016-10-05T23:32:51Z",
+      "pushed_at": "2026-12-02T02:19:15Z",
+      "category": "web-dev",
+      "score": 95.0,
+      "breakdown": {
+        "popularity": 25.0,
+        "freshness": 20.0,
+        "maintenance": 15.0,
+        "community": 10.0,
+        "docs": 15.0,
+        "one_click": 10.0
+      },
+      "verdict": "\ud83d\udc51 Legendary",
+      "flags": [
+        "\ud83d\ude80 One-click ready",
+        "\u2705 Actively maintained",
+        "\ud83d\udcdc MIT licensed",
+        "\ud83c\udf31 Beginner friendly"
+      ],
+      "status": "scored",
+      "source": "ingest",
+      "source_ref": "seeds/repos.txt",
+      "first_seen": 1796178774.653681,
+      "enriched_at": 1796178853.8087282,
+      "error": null
+    },
+    {
+      "full_name": "pytorch/pytorch",
+      "display_name": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "language": "Python",
+      "topics": [
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "machine-learning",
+        "neural-network",
+        "numpy",
+        "python",
+        "tensor"
+      ],
+      "stars": 105868,
+      "forks": 30659,
+      "open_issues": 18817,
+      "license": "Other",
+      "homepage": "https://pytorch.org",
+      "archived": 0,
+      "created_at": "2016-08-13T05:26:41Z",
+      "pushed_at": "2026-12-02T02:32:16Z",
+      "category": "data-ml",
+      "score": 95.0,
+      "breakdown": {
+        "popularity": 25.0,
+        "freshness": 20.0,
+        "maintenance": 10.0,
+        "community": 10.0,
+        "docs": 15.0,
+        "one_click": 15.0
+      },
+      "verdict": "\ud83d\udc51 Legendary",
+      "flags": [
+        "\ud83d\ude80 One-click ready",
+        "\u2705 Actively maintained",
+        "\ud83d\udcdc Other licensed",
+        "\ud83c\udf31 Beginner friendly"
+      ],
+      "status": "scored",
+      "source": "ingest",
+      "source_ref": "seeds/repos.txt",
+      "first_seen": 1796178774.6594934,
+      "enriched_at": 1796178858.5010161,
       "error": null
     },
     {
@@ -365,18 +365,18 @@
         "wiki",
         "workspace"
       ],
-      "stars": 80873,
-      "forks": 6044,
-      "open_issues": 675,
+      "stars": 81338,
+      "forks": 6111,
+      "open_issues": 666,
       "license": "Other",
       "homepage": "https://affine.pro",
       "archived": 0,
       "created_at": "2022-07-31T18:45:21Z",
-      "pushed_at": "2026-12-01T01:57:37Z",
+      "pushed_at": "2026-12-02T02:33:14Z",
       "category": "devtools",
-      "score": 94.0,
+      "score": 94.1,
       "breakdown": {
-        "popularity": 24.5,
+        "popularity": 24.6,
         "freshness": 20.0,
         "maintenance": 15.0,
         "community": 9.5,
@@ -393,8 +393,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1796090757.779309,
-      "enriched_at": 1796090809.4410794,
+      "first_seen": 1796178819.2556307,
+      "enriched_at": 1796178893.660393,
       "error": null
     },
     {
@@ -411,14 +411,14 @@
         "harness",
         "repository-level-context"
       ],
-      "stars": 57494,
-      "forks": 4640,
-      "open_issues": 348,
+      "stars": 57723,
+      "forks": 4662,
+      "open_issues": 353,
       "license": "Apache-2.0",
       "homepage": "https://open-codereview.ai",
       "archived": 0,
       "created_at": "2026-05-18T02:16:36Z",
-      "pushed_at": "2026-11-30T13:28:27Z",
+      "pushed_at": "2026-12-01T23:28:33Z",
       "category": "ai-agents",
       "score": 94.0,
       "breakdown": {
@@ -439,8 +439,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1796090757.7814884,
-      "enriched_at": 1796090811.9275591,
+      "first_seen": 1796178819.2611876,
+      "enriched_at": 1796178897.3262188,
       "error": null
     },
     {
@@ -471,14 +471,14 @@
         "workflow",
         "workflow-automation"
       ],
-      "stars": 212633,
-      "forks": 61710,
-      "open_issues": 1344,
+      "stars": 212788,
+      "forks": 61722,
+      "open_issues": 1334,
       "license": "Other",
       "homepage": "https://n8n.io",
       "archived": 0,
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-01T01:49:24Z",
+      "pushed_at": "2026-12-02T02:20:39Z",
       "category": "automation",
       "score": 90.0,
       "breakdown": {
@@ -497,20 +497,19 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.3566341,
-      "enriched_at": 1796090785.501355,
+      "first_seen": 1796178774.6575465,
+      "enriched_at": 1796178857.2762294,
       "error": null
     },
     {
       "full_name": "atilaahmettaner/tradingview-mcp",
-      "display_name": "atilaahmettaner/tradingview-mcp",
-      "url": "https://github.com/atilaahmettaner/tradingview-mcp",
-      "description": "MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP.",
+      "display_name": "atilaahmettaner/tradingmcp",
+      "url": "https://github.com/atilaahmettaner/tradingmcp",
+      "description": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.",
       "language": "Python",
       "topics": [
         "claude-desktop",
         "cryptocurrency",
-        "futures",
         "market-data",
         "mcp-server",
         "mcp-tools",
@@ -519,17 +518,16 @@
         "stock-market",
         "technical-analysis",
         "trading-mcp",
-        "trading-strategies",
-        "tradingview"
+        "trading-strategies"
       ],
-      "stars": 5359,
+      "stars": 5361,
       "forks": 1040,
       "open_issues": 9,
       "license": "MIT",
       "homepage": "https://tradingmcp.ai",
       "archived": 0,
       "created_at": "2025-08-08T22:34:03Z",
-      "pushed_at": "2026-11-28T18:39:31Z",
+      "pushed_at": "2026-12-01T21:57:01Z",
       "category": "self-hosted",
       "score": 89.1,
       "breakdown": {
@@ -550,8 +548,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.367604,
-      "enriched_at": 1796090797.4390538,
+      "first_seen": 1796178774.6874523,
+      "enriched_at": 1796178875.60332,
       "error": null
     },
     {
@@ -570,14 +568,14 @@
         "react",
         "react-native"
       ],
-      "stars": 127031,
-      "forks": 25446,
-      "open_issues": 1504,
+      "stars": 127034,
+      "forks": 25448,
+      "open_issues": 1511,
       "license": "MIT",
       "homepage": "https://reactnative.dev",
       "archived": 0,
       "created_at": "2015-01-09T18:10:16Z",
-      "pushed_at": "2026-12-01T00:24:32Z",
+      "pushed_at": "2026-12-02T01:30:06Z",
       "category": "mobile",
       "score": 88.0,
       "breakdown": {
@@ -596,8 +594,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.356275,
-      "enriched_at": 1796090785.0933187,
+      "first_seen": 1796178774.6566167,
+      "enriched_at": 1796178856.6079524,
       "error": null
     },
     {
@@ -607,18 +605,18 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "topics": [],
-      "stars": 18601,
-      "forks": 1589,
-      "open_issues": 1256,
+      "stars": 18730,
+      "forks": 1608,
+      "open_issues": 1225,
       "license": "AGPL-3.0",
       "homepage": "https://sure.am",
       "archived": 0,
       "created_at": "2025-07-23T04:13:55Z",
-      "pushed_at": "2026-12-01T00:16:56Z",
+      "pushed_at": "2026-12-02T02:33:51Z",
       "category": "other",
-      "score": 86.3,
+      "score": 86.4,
       "breakdown": {
-        "popularity": 21.3,
+        "popularity": 21.4,
         "freshness": 20.0,
         "maintenance": 15.0,
         "community": 8.0,
@@ -635,8 +633,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1796090757.7835429,
-      "enriched_at": 1796090814.3122575,
+      "first_seen": 1796178819.2666314,
+      "enriched_at": 1796178900.8680055,
       "error": null
     },
     {
@@ -652,9 +650,9 @@
         "list",
         "resource"
       ],
-      "stars": 402676,
-      "forks": 67318,
-      "open_issues": 142,
+      "stars": 402967,
+      "forks": 67340,
+      "open_issues": 148,
       "license": "CC-BY-4.0",
       "homepage": "https://ebookfoundation.github.io/free-programming-books/",
       "archived": 0,
@@ -678,8 +676,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1796090723.3599012,
-      "enriched_at": 1796090789.3647048,
+      "first_seen": 1796178774.6666133,
+      "enriched_at": 1796178862.7575278,
       "error": null
     },
     {
@@ -705,9 +703,9 @@
         "udp-proxy-server",
         "web-server"
       ],
-      "stars": 34024,
-      "forks": 8645,
-      "open_issues": 504,
+      "stars": 34156,
+      "forks": 8692,
+      "open_issues": 511,
       "license": "BSD-2-Clause",
       "homepage": "https://nginx.org/",
       "archived": 0,
@@ -731,8 +729,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1796090757.7769005,
-      "enriched_at": 1796090806.4216843,
+      "first_seen": 1796178819.2493813,
+      "enriched_at": 1796178889.3611832,
       "error": null
     }
   ],
@@ -750,7 +748,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 143863,
+        "stars": 143906,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -766,7 +764,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 120561,
+        "stars": 120643,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -780,7 +778,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 252988,
+        "stars": 253024,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -794,7 +792,21 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 123646,
+        "stars": 124190,
+        "language": "JavaScript",
+        "status": "scored"
+      },
+      {
+        "full_name": "carbon-app/carbon",
+        "url": "https://github.com/carbon-app/carbon",
+        "description": ":black_heart: Create and share beautiful images of your source code",
+        "score": 86.0,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 36152,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -808,7 +820,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 53465,
+        "stars": 53536,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -822,7 +834,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 53080,
+        "stars": 53200,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -830,27 +842,14 @@
         "full_name": "ag-ui-protocol/ag-ui",
         "url": "https://github.com/ag-ui-protocol/ag-ui",
         "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-        "score": 85.0,
+        "score": 85.1,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 22285,
+        "stars": 22403,
         "language": "TypeScript",
-        "status": "scored"
-      },
-      {
-        "full_name": "carbon-app/carbon",
-        "url": "https://github.com/carbon-app/carbon",
-        "description": ":black_heart: Create and share beautiful images of your source code",
-        "score": 83.0,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\ud83d\udcdc MIT licensed"
-        ],
-        "stars": 36153,
-        "language": "JavaScript",
         "status": "scored"
       },
       {
@@ -863,7 +862,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 18042,
+        "stars": 18053,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -871,13 +870,13 @@
         "full_name": "xiaoyouchr/ghost-downloader-3",
         "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
         "description": "The only downloader you need. \u4e0b\u8f7d\u5668\u7684\u96c6\u5927\u6210\u8005\u3002",
-        "score": 82.7,
+        "score": 82.8,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc GPL-3.0 licensed"
         ],
-        "stars": 22030,
+        "stars": 22788,
         "language": "Python",
         "status": "scored"
       }
@@ -895,7 +894,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 159910,
+        "stars": 160002,
         "language": "Svelte",
         "status": "scored"
       },
@@ -911,7 +910,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 17043,
+        "stars": 17348,
         "language": "Python",
         "status": "scored"
       },
@@ -927,7 +926,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 188655,
+        "stars": 188775,
         "language": "Go",
         "status": "scored"
       },
@@ -943,7 +942,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 136816,
+        "stars": 136954,
         "language": "C++",
         "status": "scored"
       },
@@ -957,7 +956,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 150206,
+        "stars": 150260,
         "language": "Python",
         "status": "scored"
       },
@@ -973,7 +972,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 6924,
+        "stars": 6927,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -981,13 +980,13 @@
         "full_name": "jingyaogong/minimind",
         "url": "https://github.com/jingyaogong/minimind",
         "description": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours.",
-        "score": 85.3,
+        "score": 85.4,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 73727,
+        "stars": 74333,
         "language": "Python",
         "status": "scored"
       },
@@ -1001,7 +1000,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 188233,
+        "stars": 188250,
         "language": "Python",
         "status": "scored"
       },
@@ -1015,7 +1014,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 13319,
+        "stars": 13482,
         "language": "C++",
         "status": "scored"
       },
@@ -1023,13 +1022,13 @@
         "full_name": "elementalsouls/claude-bughunter",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "score": 84.1,
+        "score": 84.3,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 30277,
+        "stars": 31855,
         "language": "Python",
         "status": "scored"
       }
@@ -1047,7 +1046,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 57494,
+        "stars": 57723,
         "language": "Go",
         "status": "scored"
       },
@@ -1063,7 +1062,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 122428,
+        "stars": 122515,
         "language": "Python",
         "status": "scored"
       },
@@ -1077,7 +1076,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 61392,
+        "stars": 61418,
         "language": "Python",
         "status": "scored"
       },
@@ -1091,7 +1090,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 330877,
+        "stars": 330649,
         "language": "Shell",
         "status": "scored"
       },
@@ -1105,7 +1104,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 50677,
+        "stars": 50683,
         "language": "Ruby",
         "status": "scored"
       },
@@ -1119,7 +1118,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 47642,
+        "stars": 47618,
         "language": "Python",
         "status": "scored"
       },
@@ -1133,7 +1132,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 15890,
+        "stars": 16072,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1148,7 +1147,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5516,
+        "stars": 5533,
         "language": "Python",
         "status": "scored"
       },
@@ -1162,7 +1161,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 34123,
+        "stars": 34319,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1170,13 +1169,13 @@
         "full_name": "kajisho5/ffmpeg-skill",
         "url": "https://github.com/kajisho5/ffmpeg-skill",
         "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-        "score": 81.1,
+        "score": 81.2,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 13053,
+        "stars": 13413,
         "language": "Python",
         "status": "scored"
       }
@@ -1194,7 +1193,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 88197,
+        "stars": 88317,
         "language": "Python",
         "status": "scored"
       },
@@ -1210,7 +1209,7 @@
           "\ud83d\udcdc BSD-3-Clause licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 107283,
+        "stars": 107497,
         "language": "Python",
         "status": "scored"
       },
@@ -1224,7 +1223,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 213810,
+        "stars": 214605,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1239,7 +1238,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 33014,
+        "stars": 33024,
         "language": "Python",
         "status": "scored"
       },
@@ -1255,7 +1254,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 72002,
+        "stars": 72046,
         "language": "Python",
         "status": "scored"
       },
@@ -1269,7 +1268,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 101433,
+        "stars": 101536,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1285,7 +1284,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 18599,
+        "stars": 18602,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1299,7 +1298,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 65710,
+        "stars": 65734,
         "language": "Python",
         "status": "scored"
       },
@@ -1313,7 +1312,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 26620,
+        "stars": 26632,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1321,13 +1320,148 @@
         "full_name": "gocolly/colly",
         "url": "https://github.com/gocolly/colly",
         "description": "Elegant Scraper and Crawler Framework for Golang",
-        "score": 76.2,
+        "score": 83.2,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
+          "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 25610,
+        "stars": 25612,
         "language": "Go",
+        "status": "scored"
+      }
+    ],
+    "devtools": [
+      {
+        "full_name": "toeverything/affine",
+        "url": "https://github.com/toeverything/AFFiNE",
+        "description": "There can be more than Notion and Miro. AFFiNE(pronounced [\u0259\u2018fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+        "score": 94.1,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\ud83d\ude80 One-click ready",
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Other licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 81338,
+        "language": "TypeScript",
+        "status": "scored"
+      },
+      {
+        "full_name": "junegunn/fzf",
+        "url": "https://github.com/junegunn/fzf",
+        "description": ":cherry_blossom: A command-line fuzzy finder",
+        "score": 93.5,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\ud83d\ude80 One-click ready",
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 84711,
+        "language": "Go",
+        "status": "scored"
+      },
+      {
+        "full_name": "cli/cli",
+        "url": "https://github.com/cli/cli",
+        "description": "GitHub\u2019s official command line tool",
+        "score": 90.3,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 47399,
+        "language": "Go",
+        "status": "scored"
+      },
+      {
+        "full_name": "rtk-ai/rtk",
+        "url": "https://github.com/rtk-ai/rtk",
+        "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+        "score": 90.1,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Apache-2.0 licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 88458,
+        "language": "Rust",
+        "status": "scored"
+      },
+      {
+        "full_name": "chromedevtools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "score": 86.1,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Apache-2.0 licensed"
+        ],
+        "stars": 60100,
+        "language": "TypeScript",
+        "status": "scored"
+      },
+      {
+        "full_name": "sharkdp/bat",
+        "url": "https://github.com/sharkdp/bat",
+        "description": "A cat(1) clone with wings.",
+        "score": 84.4,
+        "verdict": "\ud83e\udd47 Excellent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Apache-2.0 licensed"
+        ],
+        "stars": 61670,
+        "language": "Rust",
+        "status": "scored"
+      },
+      {
+        "full_name": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "score": 83.7,
+        "verdict": "\ud83e\udd47 Excellent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 77216,
+        "language": "HTML",
+        "status": "scored"
+      },
+      {
+        "full_name": "danielmiessler/seclists",
+        "url": "https://github.com/danielmiessler/SecLists",
+        "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
+        "score": 81.4,
+        "verdict": "\ud83e\udd47 Excellent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 75080,
+        "language": "PHP",
+        "status": "scored"
+      },
+      {
+        "full_name": "hkuds/cli-anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "score": 77.7,
+        "verdict": "\ud83e\udd47 Excellent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Apache-2.0 licensed"
+        ],
+        "stars": 69474,
+        "language": "Python",
         "status": "scored"
       }
     ],
@@ -1336,7 +1470,7 @@
         "full_name": "we-promise/sure",
         "url": "https://github.com/we-promise/sure",
         "description": "The personal finance app for everyone (by everyone)",
-        "score": 86.3,
+        "score": 86.4,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1344,7 +1478,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 18601,
+        "stars": 18730,
         "language": "Ruby",
         "status": "scored"
       },
@@ -1352,13 +1486,13 @@
         "full_name": "facefusion/facefusion",
         "url": "https://github.com/facefusion/facefusion",
         "description": "Industry leading face manipulation platform",
-        "score": 83.7,
+        "score": 83.8,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 30901,
+        "stars": 30917,
         "language": "Python",
         "status": "scored"
       },
@@ -1372,7 +1506,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 17532,
+        "stars": 17540,
         "language": "Python",
         "status": "scored"
       },
@@ -1385,7 +1519,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 12850,
+        "stars": 12859,
         "language": "Python",
         "status": "scored"
       },
@@ -1398,7 +1532,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 19634,
+        "stars": 19647,
         "language": "Python",
         "status": "scored"
       },
@@ -1412,22 +1546,8 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 2699,
+        "stars": 2726,
         "language": "Objective-C",
-        "status": "scored"
-      },
-      {
-        "full_name": "oxydizer/rediwm",
-        "url": "https://github.com/oxydizer/rediwm",
-        "description": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes  everything in one process",
-        "score": 66.7,
-        "verdict": "\ud83e\udd48 Solid",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed"
-        ],
-        "stars": 231,
-        "language": "Zig",
         "status": "scored"
       },
       {
@@ -1439,22 +1559,21 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 27348,
+        "stars": 27350,
         "language": "Python",
         "status": "scored"
       },
       {
-        "full_name": "0xsufi/fieldforge",
-        "url": "https://github.com/0xSufi/fieldforge",
-        "description": "Open-source, GPU-first EM simulation + automated meshing for KiCad ",
-        "score": 57.5,
-        "verdict": "\ud83e\udd48 Solid",
+        "full_name": "zaneham/jovial-compiler",
+        "url": "https://github.com/Zaneham/jovial-compiler",
+        "description": "A compiler for the Jovial Language",
+        "score": 45.8,
+        "verdict": "\ud83e\udd49 Decent",
         "flags": [
-          "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 86,
-        "language": "Python",
+        "stars": 17,
+        "language": "Rust",
         "status": "scored"
       },
       {
@@ -1472,146 +1591,12 @@
         "status": "scored"
       }
     ],
-    "devtools": [
-      {
-        "full_name": "toeverything/affine",
-        "url": "https://github.com/toeverything/AFFiNE",
-        "description": "There can be more than Notion and Miro. AFFiNE(pronounced [\u0259\u2018fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-        "score": 94.0,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\ud83d\ude80 One-click ready",
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Other licensed",
-          "\ud83c\udf31 Beginner friendly"
-        ],
-        "stars": 80873,
-        "language": "TypeScript",
-        "status": "scored"
-      },
-      {
-        "full_name": "junegunn/fzf",
-        "url": "https://github.com/junegunn/fzf",
-        "description": ":cherry_blossom: A command-line fuzzy finder",
-        "score": 93.4,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\ud83d\ude80 One-click ready",
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed",
-          "\ud83c\udf31 Beginner friendly"
-        ],
-        "stars": 84682,
-        "language": "Go",
-        "status": "scored"
-      },
-      {
-        "full_name": "cli/cli",
-        "url": "https://github.com/cli/cli",
-        "description": "GitHub\u2019s official command line tool",
-        "score": 90.3,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed",
-          "\ud83c\udf31 Beginner friendly"
-        ],
-        "stars": 47363,
-        "language": "Go",
-        "status": "scored"
-      },
-      {
-        "full_name": "rtk-ai/rtk",
-        "url": "https://github.com/rtk-ai/rtk",
-        "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-        "score": 90.1,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed",
-          "\ud83c\udf31 Beginner friendly"
-        ],
-        "stars": 88347,
-        "language": "Rust",
-        "status": "scored"
-      },
-      {
-        "full_name": "chromedevtools/chrome-devtools-mcp",
-        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "description": "Chrome DevTools for coding agents",
-        "score": 86.1,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed"
-        ],
-        "stars": 59980,
-        "language": "TypeScript",
-        "status": "scored"
-      },
-      {
-        "full_name": "sharkdp/bat",
-        "url": "https://github.com/sharkdp/bat",
-        "description": "A cat(1) clone with wings.",
-        "score": 84.3,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed"
-        ],
-        "stars": 61643,
-        "language": "Rust",
-        "status": "scored"
-      },
-      {
-        "full_name": "cathrynlavery/diagram-design",
-        "url": "https://github.com/cathrynlavery/diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "score": 83.7,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed"
-        ],
-        "stars": 76256,
-        "language": "HTML",
-        "status": "scored"
-      },
-      {
-        "full_name": "danielmiessler/seclists",
-        "url": "https://github.com/danielmiessler/SecLists",
-        "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
-        "score": 81.4,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed"
-        ],
-        "stars": 75059,
-        "language": "PHP",
-        "status": "scored"
-      },
-      {
-        "full_name": "hkuds/cli-anything",
-        "url": "https://github.com/HKUDS/CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "score": 77.7,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed"
-        ],
-        "stars": 68862,
-        "language": "Python",
-        "status": "scored"
-      }
-    ],
     "ai-media": [
       {
         "full_name": "zhouxiaoka/autoclip",
         "url": "https://github.com/zhouxiaoka/autoclip",
         "description": "AutoClip\uff5cThe open-source OpusClip alternative \u2014 local-first AI clipping & MCP server, zero subscriptions. \u4e00\u4e2a\u94fe\u63a5\uff0c\u4e00\u952e\u51fa\u7247\u3002\u5f00\u6e90 AI \u89c6\u9891\u526a\u8f91\u684c\u9762\u5de5\u5177\uff0c\u5c06\u64ad\u5ba2\u3001\u8bbf\u8c08\u3001\u8bfe\u7a0b\u7b49\u957f\u89c6\u9891\u81ea\u52a8\u526a\u6210\u77ed\u89c6\u9891\uff0c\u751f\u6210\u5b57\u5e55\u3001\u5c01\u9762\u548c\u53d1\u5e03\u6587\u6848\uff0c\u9002\u914d\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001TikTok\u3001Reels \u4e0e YouTube Shorts\u3002",
-        "score": 95.0,
+        "score": 95.2,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1619,7 +1604,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 19489,
+        "stars": 20258,
         "language": "Python",
         "status": "scored"
       },
@@ -1633,7 +1618,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc GPL-3.0 licensed"
         ],
-        "stars": 149376,
+        "stars": 149530,
         "language": "Python",
         "status": "scored"
       },
@@ -1646,7 +1631,7 @@
         "flags": [
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 11552,
+        "stars": 11571,
         "language": "Python",
         "status": "scored"
       },
@@ -1661,7 +1646,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 165413,
+        "stars": 165415,
         "language": "Python",
         "status": "scored"
       },
@@ -1677,7 +1662,7 @@
           "\ud83d\udcdc MPL-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 46288,
+        "stars": 46292,
         "language": "Python",
         "status": "scored"
       },
@@ -1690,22 +1675,8 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 39402,
+        "stars": 39422,
         "language": "Python",
-        "status": "scored"
-      },
-      {
-        "full_name": "satviksinha/dictate",
-        "url": "https://github.com/satviksinha/dictate",
-        "description": "On-device dictation for iPhone: speak, get a tidy message typed into any app. Apple speech model + Qwen3.5 2B via MLX, nothing leaves the phone.",
-        "score": 50.7,
-        "verdict": "\ud83e\udd49 Decent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed"
-        ],
-        "stars": 21,
-        "language": "Swift",
         "status": "scored"
       },
       {
@@ -1718,7 +1689,7 @@
           "\u26a0\ufe0f Might be abandoned",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 4721,
+        "stars": 4723,
         "language": "HTML",
         "status": "scored"
       }
@@ -1736,7 +1707,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 45049,
+        "stars": 45057,
         "language": "Python",
         "status": "scored"
       },
@@ -1750,7 +1721,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 502294,
+        "stars": 502460,
         "language": "Python",
         "status": "scored"
       },
@@ -1764,7 +1735,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 32253,
+        "stars": 32341,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1778,7 +1749,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 1912,
+        "stars": 1911,
         "language": "Python",
         "status": "scored"
       },
@@ -1807,7 +1778,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 212633,
+        "stars": 212788,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1815,13 +1786,13 @@
         "full_name": "stablyai/orca",
         "url": "https://github.com/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "score": 87.9,
+        "score": 88.0,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 147460,
+        "stars": 149661,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1835,7 +1806,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 78262,
+        "stars": 78995,
         "language": "Python",
         "status": "scored"
       },
@@ -1848,68 +1819,8 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 7363,
+        "stars": 7371,
         "language": "JavaScript",
-        "status": "scored"
-      }
-    ],
-    "data-ml": [
-      {
-        "full_name": "pytorch/pytorch",
-        "url": "https://github.com/pytorch/pytorch",
-        "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "score": 95.0,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\ud83d\ude80 One-click ready",
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Other licensed",
-          "\ud83c\udf31 Beginner friendly"
-        ],
-        "stars": 105808,
-        "language": "Python",
-        "status": "scored"
-      },
-      {
-        "full_name": "pandas-dev/pandas",
-        "url": "https://github.com/pandas-dev/pandas",
-        "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
-        "score": 86.5,
-        "verdict": "\ud83d\udc51 Legendary",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc BSD-3-Clause licensed"
-        ],
-        "stars": 50685,
-        "language": "Python",
-        "status": "scored"
-      },
-      {
-        "full_name": "infino-ai/infino",
-        "url": "https://github.com/infino-ai/infino",
-        "description": "Search library with full-text, vector and SQL indexes inside Parquet. ~2\u00d7 faster than Lucene on top-k. ",
-        "score": 65.1,
-        "verdict": "\ud83e\udd48 Solid",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed"
-        ],
-        "stars": 172,
-        "language": "Rust",
-        "status": "scored"
-      },
-      {
-        "full_name": "xinntao/real-esrgan",
-        "url": "https://github.com/xinntao/Real-ESRGAN",
-        "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
-        "score": 58.1,
-        "verdict": "\ud83e\udd48 Solid",
-        "flags": [
-          "\u26a0\ufe0f Might be abandoned",
-          "\ud83d\udcdc BSD-3-Clause licensed"
-        ],
-        "stars": 37801,
-        "language": "Python",
         "status": "scored"
       }
     ],
@@ -1924,7 +1835,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc CC-BY-4.0 licensed"
         ],
-        "stars": 402676,
+        "stars": 402967,
         "language": "Python",
         "status": "scored"
       },
@@ -1946,12 +1857,12 @@
         "full_name": "sindresorhus/awesome",
         "url": "https://github.com/sindresorhus/awesome",
         "description": "\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-        "score": 75.0,
+        "score": 70.0,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\ud83d\udcdc CC0-1.0 licensed"
         ],
-        "stars": 545538,
+        "stars": 546043,
         "language": null,
         "status": "scored"
       },
@@ -1981,7 +1892,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 127031,
+        "stars": 127034,
         "language": "C++",
         "status": "scored"
       },
@@ -1995,7 +1906,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 181504,
+        "stars": 181529,
         "language": "Dart",
         "status": "scored"
       },
@@ -2009,30 +1920,30 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 9809,
+        "stars": 10223,
         "language": "Shell",
         "status": "scored"
       },
       {
-        "full_name": "maam00/fujikit",
-        "url": "https://github.com/maam00/fujikit",
-        "description": "Safe, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion)",
-        "score": 61.2,
-        "verdict": "\ud83e\udd48 Solid",
+        "full_name": "shobhitagarwal1612/buyhatke",
+        "url": "https://github.com/shobhitagarwal1612/Buyhatke",
+        "description": "Implements the AutoCoupons feature in Android which is currently up and running successfully on the desktop through the Buyhatke chrome extension (link: http://compare.buyhatke.com/extension.php)",
+        "score": 17.3,
+        "verdict": "\ud83e\uddea Experimental",
         "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed"
+          "\u26a0\ufe0f Might be abandoned",
+          "\ud83d\udeab No license \u2014 careful using this commercially"
         ],
-        "stars": 136,
-        "language": "Swift",
+        "stars": 1,
+        "language": "Java",
         "status": "scored"
       }
     ],
     "self-hosted": [
       {
         "full_name": "atilaahmettaner/tradingview-mcp",
-        "url": "https://github.com/atilaahmettaner/tradingview-mcp",
-        "description": "MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP.",
+        "url": "https://github.com/atilaahmettaner/tradingmcp",
+        "description": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.",
         "score": 89.1,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
@@ -2041,7 +1952,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5359,
+        "stars": 5361,
         "language": "Python",
         "status": "scored"
       },
@@ -2055,7 +1966,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 342052,
+        "stars": 342355,
         "language": null,
         "status": "scored"
       },
@@ -2069,7 +1980,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 20765,
+        "stars": 20770,
         "language": "C#",
         "status": "scored"
       },
@@ -2087,28 +1998,50 @@
         "status": "scored"
       }
     ],
-    "uncategorised": [
+    "data-ml": [
       {
-        "full_name": "cheahjs/free-llm-api-resources",
-        "url": "https://github.com/cheahjs/free-llm-api-resources",
-        "description": null,
-        "score": 0.0,
-        "verdict": "",
-        "flags": [],
-        "stars": 0,
-        "language": null,
-        "status": "gone"
+        "full_name": "pytorch/pytorch",
+        "url": "https://github.com/pytorch/pytorch",
+        "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+        "score": 95.0,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\ud83d\ude80 One-click ready",
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Other licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 105868,
+        "language": "Python",
+        "status": "scored"
       },
       {
-        "full_name": "hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09",
-        "url": "https://github.com/hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09",
-        "description": null,
-        "score": 0.0,
-        "verdict": "",
-        "flags": [],
-        "stars": 0,
-        "language": null,
-        "status": "gone"
+        "full_name": "pandas-dev/pandas",
+        "url": "https://github.com/pandas-dev/pandas",
+        "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+        "score": 86.5,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc BSD-3-Clause licensed"
+        ],
+        "stars": 50704,
+        "language": "Python",
+        "status": "scored"
+      },
+      {
+        "full_name": "xinntao/real-esrgan",
+        "url": "https://github.com/xinntao/Real-ESRGAN",
+        "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
+        "score": 58.1,
+        "verdict": "\ud83e\udd48 Solid",
+        "flags": [
+          "\u26a0\ufe0f Might be abandoned",
+          "\ud83d\udcdc BSD-3-Clause licensed"
+        ],
+        "stars": 37832,
+        "language": "Python",
+        "status": "scored"
       }
     ],
     "security": [
@@ -2122,9 +2055,22 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-2-Clause licensed"
         ],
-        "stars": 34024,
+        "stars": 34156,
         "language": "C",
         "status": "scored"
+      }
+    ],
+    "uncategorised": [
+      {
+        "full_name": "cheahjs/free-llm-api-resources",
+        "url": "https://github.com/cheahjs/free-llm-api-resources",
+        "description": null,
+        "score": 0.0,
+        "verdict": "",
+        "flags": [],
+        "stars": 0,
+        "language": null,
+        "status": "gone"
       }
     ]
   }
