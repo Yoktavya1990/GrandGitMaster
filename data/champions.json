@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19 17:07 UTC",
+  "generated_at": "2026-12-19 21:20 UTC",
   "stats": {
-    "total": 110,
-    "scored": 108,
+    "total": 111,
+    "scored": 109,
     "pending": 0,
     "from_x": 0
   },
@@ -30,9 +30,9 @@
         "ui",
         "webui"
       ],
-      "stars": 161500,
-      "forks": 23408,
-      "open_issues": 172,
+      "stars": 161519,
+      "forks": 23412,
+      "open_issues": 174,
       "license": "Other",
       "homepage": "https://openwebui.com",
       "archived": 0,
@@ -58,8 +58,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.793821,
-      "enriched_at": 1797700025.1277206,
+      "first_seen": 1797715172.7553816,
+      "enriched_at": 1797715195.0211916,
       "error": null
     },
     {
@@ -83,14 +83,14 @@
         "palantir",
         "situation"
       ],
-      "stars": 95701,
-      "forks": 14645,
-      "open_issues": 374,
+      "stars": 95723,
+      "forks": 14647,
+      "open_issues": 379,
       "license": "AGPL-3.0",
       "homepage": "https://www.worldmonitor.app",
       "archived": 0,
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-12-19T16:01:02Z",
+      "pushed_at": "2026-12-19T20:28:39Z",
       "category": "ai-agents",
       "score": 99.9,
       "breakdown": {
@@ -111,8 +111,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1797700009.141608,
-      "enriched_at": 1797700067.3302972,
+      "first_seen": 1797715178.1415205,
+      "enriched_at": 1797715239.6118014,
       "error": null
     },
     {
@@ -139,8 +139,8 @@
         "web-crawling",
         "web-scraping"
       ],
-      "stars": 89186,
-      "forks": 9337,
+      "stars": 89189,
+      "forks": 9338,
       "open_issues": 418,
       "license": "Apache-2.0",
       "homepage": "https://crawl4ai.com/signin/?ref=github-about",
@@ -167,8 +167,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.796216,
-      "enriched_at": 1797700026.0903904,
+      "first_seen": 1797715172.7575996,
+      "enriched_at": 1797715196.1257024,
       "error": null
     },
     {
@@ -198,14 +198,14 @@
         "trade",
         "trading"
       ],
-      "stars": 45269,
+      "stars": 45273,
       "forks": 9064,
       "open_issues": 852,
       "license": "MIT",
       "homepage": "https://docs.ccxt.com",
       "archived": 0,
       "created_at": "2017-05-14T15:41:56Z",
-      "pushed_at": "2026-12-18T18:38:00Z",
+      "pushed_at": "2026-12-19T17:30:48Z",
       "category": "apis",
       "score": 98.2,
       "breakdown": {
@@ -226,8 +226,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8466384,
-      "enriched_at": 1797700044.2425628,
+      "first_seen": 1797715172.7978537,
+      "enriched_at": 1797715215.912151,
       "error": null
     },
     {
@@ -252,14 +252,14 @@
         "universal",
         "vercel"
       ],
-      "stars": 144066,
+      "stars": 144068,
       "forks": 32192,
-      "open_issues": 4284,
+      "open_issues": 4280,
       "license": "MIT",
       "homepage": "https://nextjs.org",
       "archived": 0,
       "created_at": "2016-10-05T23:32:51Z",
-      "pushed_at": "2026-12-19T14:13:10Z",
+      "pushed_at": "2026-12-19T21:16:20Z",
       "category": "web-dev",
       "score": 95.0,
       "breakdown": {
@@ -280,8 +280,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8017037,
-      "enriched_at": 1797700028.7430606,
+      "first_seen": 1797715172.7632158,
+      "enriched_at": 1797715198.966402,
       "error": null
     },
     {
@@ -300,14 +300,14 @@
         "python",
         "tensor"
       ],
-      "stars": 106170,
-      "forks": 30304,
-      "open_issues": 19449,
+      "stars": 106183,
+      "forks": 30307,
+      "open_issues": 19436,
       "license": "Other",
       "homepage": "https://pytorch.org",
       "archived": 0,
       "created_at": "2016-08-13T05:26:41Z",
-      "pushed_at": "2026-12-19T16:46:07Z",
+      "pushed_at": "2026-12-19T21:08:33Z",
       "category": "data-ml",
       "score": 95.0,
       "breakdown": {
@@ -328,8 +328,60 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8090312,
-      "enriched_at": 1797700032.6374953,
+      "first_seen": 1797715172.769737,
+      "enriched_at": 1797715203.0766394,
+      "error": null
+    },
+    {
+      "full_name": "bittersecurity/decepticon",
+      "display_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "stars": 20510,
+      "forks": 3439,
+      "open_issues": 86,
+      "license": "Apache-2.0",
+      "homepage": "https://decepticon.red",
+      "archived": 0,
+      "created_at": "2025-06-06T12:55:02Z",
+      "pushed_at": "2026-12-19T12:07:51Z",
+      "category": "security",
+      "score": 93.4,
+      "breakdown": {
+        "popularity": 21.6,
+        "freshness": 20.0,
+        "maintenance": 15.0,
+        "community": 8.8,
+        "docs": 15.0,
+        "one_click": 13.0
+      },
+      "verdict": "\ud83d\udc51 Legendary",
+      "flags": [
+        "\ud83d\ude80 One-click ready",
+        "\u2705 Actively maintained",
+        "\ud83d\udcdc Apache-2.0 licensed",
+        "\ud83c\udf31 Beginner friendly"
+      ],
+      "status": "scored",
+      "source": "scout",
+      "source_ref": "trending",
+      "first_seen": 1797715178.1265264,
+      "enriched_at": 1797715232.6998477,
       "error": null
     },
     {
@@ -350,8 +402,8 @@
         "vim",
         "zsh"
       ],
-      "stars": 84961,
-      "forks": 3179,
+      "stars": 84967,
+      "forks": 3180,
       "open_issues": 335,
       "license": "MIT",
       "homepage": "https://junegunn.github.io/fzf/",
@@ -378,60 +430,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.7988696,
-      "enriched_at": 1797700027.5098047,
-      "error": null
-    },
-    {
-      "full_name": "bittersecurity/decepticon",
-      "display_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "stars": 20407,
-      "forks": 3423,
-      "open_issues": 86,
-      "license": "Apache-2.0",
-      "homepage": "https://decepticon.red",
-      "archived": 0,
-      "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-19T12:07:51Z",
-      "category": "security",
-      "score": 93.3,
-      "breakdown": {
-        "popularity": 21.5,
-        "freshness": 20.0,
-        "maintenance": 15.0,
-        "community": 8.8,
-        "docs": 15.0,
-        "one_click": 13.0
-      },
-      "verdict": "\ud83d\udc51 Legendary",
-      "flags": [
-        "\ud83d\ude80 One-click ready",
-        "\u2705 Actively maintained",
-        "\ud83d\udcdc Apache-2.0 licensed",
-        "\ud83c\udf31 Beginner friendly"
-      ],
-      "status": "scored",
-      "source": "scout",
-      "source_ref": "trending",
-      "first_seen": 1797700009.1221113,
-      "enriched_at": 1797700061.0405543,
+      "first_seen": 1797715172.7610245,
+      "enriched_at": 1797715197.8325698,
       "error": null
     },
     {
@@ -462,14 +462,14 @@
         "workflow",
         "workflow-automation"
       ],
-      "stars": 214670,
-      "forks": 61897,
-      "open_issues": 1145,
+      "stars": 214688,
+      "forks": 61896,
+      "open_issues": 1144,
       "license": "Other",
       "homepage": "https://n8n.io",
       "archived": 0,
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-19T15:32:55Z",
+      "pushed_at": "2026-12-19T20:39:24Z",
       "category": "automation",
       "score": 90.0,
       "breakdown": {
@@ -488,8 +488,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8057597,
-      "enriched_at": 1797700031.6180372,
+      "first_seen": 1797715172.7675679,
+      "enriched_at": 1797715201.9327934,
       "error": null
     },
     {
@@ -506,14 +506,14 @@
         "pytorch",
         "stable-diffusion"
       ],
-      "stars": 152045,
-      "forks": 18310,
-      "open_issues": 5914,
+      "stars": 152067,
+      "forks": 18313,
+      "open_issues": 5916,
       "license": "GPL-3.0",
       "homepage": "https://www.comfy.org/",
       "archived": 0,
       "created_at": "2023-01-17T03:15:56Z",
-      "pushed_at": "2026-12-19T08:37:36Z",
+      "pushed_at": "2026-12-19T21:07:07Z",
       "category": "ai-media",
       "score": 90.0,
       "breakdown": {
@@ -532,8 +532,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.7627425,
-      "enriched_at": 1797700012.440622,
+      "first_seen": 1797715172.706258,
+      "enriched_at": 1797715181.165287,
       "error": null
     },
     {
@@ -552,14 +552,14 @@
         "react",
         "react-native"
       ],
-      "stars": 127168,
+      "stars": 127170,
       "forks": 25510,
-      "open_issues": 1724,
+      "open_issues": 1725,
       "license": "MIT",
       "homepage": "https://reactnative.dev",
       "archived": 0,
       "created_at": "2015-01-09T18:10:16Z",
-      "pushed_at": "2026-12-19T16:57:26Z",
+      "pushed_at": "2026-12-19T18:16:44Z",
       "category": "mobile",
       "score": 88.0,
       "breakdown": {
@@ -578,8 +578,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8047583,
-      "enriched_at": 1797700031.1114519,
+      "first_seen": 1797715172.766493,
+      "enriched_at": 1797715201.4531186,
       "error": null
     },
     {
@@ -602,8 +602,8 @@
         "trading-strategies"
       ],
       "stars": 5417,
-      "forks": 1046,
-      "open_issues": 9,
+      "forks": 1045,
+      "open_issues": 6,
       "license": "MIT",
       "homepage": "https://tradingmcp.ai",
       "archived": 0,
@@ -629,8 +629,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8501143,
-      "enriched_at": 1797700046.3429282,
+      "first_seen": 1797715172.8025692,
+      "enriched_at": 1797715218.0126665,
       "error": null
     },
     {
@@ -646,9 +646,9 @@
         "list",
         "resource"
       ],
-      "stars": 403986,
+      "stars": 403992,
       "forks": 67356,
-      "open_issues": 168,
+      "open_issues": 174,
       "license": "CC-BY-4.0",
       "homepage": "https://ebookfoundation.github.io/free-programming-books/",
       "archived": 0,
@@ -672,8 +672,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.8165784,
-      "enriched_at": 1797700036.2147937,
+      "first_seen": 1797715172.7782009,
+      "enriched_at": 1797715206.8060324,
       "error": null
     },
     {
@@ -691,7 +691,7 @@
         "lip-sync",
         "lipsync"
       ],
-      "stars": 31183,
+      "stars": 31185,
       "forks": 5104,
       "open_issues": 0,
       "license": "Other",
@@ -717,8 +717,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1797699993.7807775,
-      "enriched_at": 1797700020.0573463,
+      "first_seen": 1797715172.7436137,
+      "enriched_at": 1797715189.7152405,
       "error": null
     }
   ],
@@ -736,7 +736,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 161500,
+        "stars": 161519,
         "language": "Svelte",
         "status": "scored"
       },
@@ -752,7 +752,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 274491,
+        "stars": 274549,
         "language": "Python",
         "status": "scored"
       },
@@ -768,7 +768,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 190736,
+        "stars": 190759,
         "language": "Go",
         "status": "scored"
       },
@@ -784,7 +784,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 139856,
+        "stars": 139881,
         "language": "C++",
         "status": "scored"
       },
@@ -800,7 +800,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 26035,
+        "stars": 26064,
         "language": "Python",
         "status": "scored"
       },
@@ -814,7 +814,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 216454,
+        "stars": 216563,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -828,7 +828,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 150948,
+        "stars": 150956,
         "language": "Python",
         "status": "scored"
       },
@@ -859,7 +859,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 8543,
+        "stars": 8602,
         "language": "C++",
         "status": "scored"
       },
@@ -873,7 +873,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 188616,
+        "stars": 188620,
         "language": "Python",
         "status": "scored"
       }
@@ -891,7 +891,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 144066,
+        "stars": 144068,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -907,7 +907,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 122123,
+        "stars": 122241,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -921,7 +921,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 251523,
+        "stars": 251535,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -935,7 +935,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 131280,
+        "stars": 131340,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -950,7 +950,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 27312,
+        "stars": 27534,
         "language": "Rust",
         "status": "scored"
       },
@@ -966,7 +966,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 10944,
+        "stars": 11035,
         "language": "Rust",
         "status": "scored"
       },
@@ -980,7 +980,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 54579,
+        "stars": 54587,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -994,7 +994,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 54562,
+        "stars": 54575,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -1022,7 +1022,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 18379,
+        "stars": 18381,
         "language": "TypeScript",
         "status": "scored"
       }
@@ -1040,7 +1040,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 95701,
+        "stars": 95723,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1056,7 +1056,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 40499,
+        "stars": 40629,
         "language": "Python",
         "status": "scored"
       },
@@ -1072,7 +1072,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 123900,
+        "stars": 123920,
         "language": "Python",
         "status": "scored"
       },
@@ -1086,7 +1086,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 51974,
+        "stars": 52082,
         "language": "Python",
         "status": "scored"
       },
@@ -1100,7 +1100,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 62045,
+        "stars": 62053,
         "language": "Python",
         "status": "scored"
       },
@@ -1114,7 +1114,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 352810,
+        "stars": 352958,
         "language": "Shell",
         "status": "scored"
       },
@@ -1128,7 +1128,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 42782,
+        "stars": 42852,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -1157,7 +1157,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5734,
+        "stars": 5737,
         "language": "Python",
         "status": "scored"
       },
@@ -1189,7 +1189,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 89186,
+        "stars": 89189,
         "language": "Python",
         "status": "scored"
       },
@@ -1205,7 +1205,7 @@
           "\ud83d\udcdc BSD-3-Clause licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 109942,
+        "stars": 109955,
         "language": "Python",
         "status": "scored"
       },
@@ -1219,7 +1219,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 221915,
+        "stars": 221964,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1234,7 +1234,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 33176,
+        "stars": 33178,
         "language": "Python",
         "status": "scored"
       },
@@ -1248,7 +1248,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 102908,
+        "stars": 102919,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1278,7 +1278,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 65944,
+        "stars": 65949,
         "language": "Python",
         "status": "scored"
       },
@@ -1292,7 +1292,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 26796,
+        "stars": 26797,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1305,7 +1305,7 @@
         "flags": [
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 25617,
+        "stars": 25616,
         "language": "Go",
         "status": "scored"
       },
@@ -1334,7 +1334,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 31183,
+        "stars": 31185,
         "language": "Python",
         "status": "scored"
       },
@@ -1342,13 +1342,13 @@
         "full_name": "google/gnm",
         "url": "https://github.com/google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "score": 76.2,
+        "score": 76.4,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 2631,
+        "stars": 2821,
         "language": "Python",
         "status": "scored"
       },
@@ -1362,7 +1362,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 17750,
+        "stars": 17754,
         "language": "Python",
         "status": "scored"
       },
@@ -1375,7 +1375,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 12943,
+        "stars": 12945,
         "language": "Python",
         "status": "scored"
       },
@@ -1388,7 +1388,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 19808,
+        "stars": 19809,
         "language": "Python",
         "status": "scored"
       },
@@ -1401,7 +1401,7 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 50262,
+        "stars": 50288,
         "language": "Python",
         "status": "scored"
       },
@@ -1409,14 +1409,28 @@
         "full_name": "marcoarment/flame",
         "url": "https://github.com/marcoarment/flame",
         "description": "Forecast's modifications to the LAME MP3 encoder",
-        "score": 61.1,
+        "score": 61.2,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 577,
+        "stars": 600,
         "language": "C",
+        "status": "scored"
+      },
+      {
+        "full_name": "xn0tsa/make-yourself-at-home",
+        "url": "https://github.com/xn0tsa/make-yourself-at-home",
+        "description": "One hard-coded secret in the Govee Home app signed everyone's session \u2014 14.8M accounts, 37.6M devices, and a kettle that wouldn't stay off. 37 findings + 1 safety issue.",
+        "score": 53.4,
+        "verdict": "\ud83e\udd49 Decent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 18,
+        "language": null,
         "status": "scored"
       },
       {
@@ -1432,20 +1446,6 @@
         "stars": 27375,
         "language": "Python",
         "status": "scored"
-      },
-      {
-        "full_name": "linuxmint/mintsystem",
-        "url": "https://github.com/linuxmint/mintsystem",
-        "description": null,
-        "score": 48.0,
-        "verdict": "\ud83e\udd49 Decent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udeab No license \u2014 careful using this commercially"
-        ],
-        "stars": 58,
-        "language": "Python",
-        "status": "scored"
       }
     ],
     "ai-media": [
@@ -1459,7 +1459,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc GPL-3.0 licensed"
         ],
-        "stars": 152045,
+        "stars": 152067,
         "language": "Python",
         "status": "scored"
       },
@@ -1474,7 +1474,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 165429,
+        "stars": 165427,
         "language": "Python",
         "status": "scored"
       },
@@ -1487,7 +1487,7 @@
         "flags": [
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 11774,
+        "stars": 11775,
         "language": "Python",
         "status": "scored"
       },
@@ -1503,7 +1503,7 @@
           "\ud83d\udcdc MPL-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 46348,
+        "stars": 46349,
         "language": "Python",
         "status": "scored"
       },
@@ -1516,7 +1516,7 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 39698,
+        "stars": 39704,
         "language": "Python",
         "status": "scored"
       },
@@ -1548,7 +1548,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 84961,
+        "stars": 84967,
         "language": "Go",
         "status": "scored"
       },
@@ -1563,7 +1563,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 47631,
+        "stars": 47634,
         "language": "Go",
         "status": "scored"
       },
@@ -1578,7 +1578,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 90386,
+        "stars": 90403,
         "language": "Rust",
         "status": "scored"
       },
@@ -1592,7 +1592,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 61870,
+        "stars": 61877,
         "language": "Rust",
         "status": "scored"
       },
@@ -1620,7 +1620,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 20361,
+        "stars": 20412,
         "language": "TypeScript",
         "status": "scored"
       }
@@ -1638,7 +1638,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 45269,
+        "stars": 45273,
         "language": "Python",
         "status": "scored"
       },
@@ -1652,7 +1652,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 505494,
+        "stars": 505514,
         "language": "Python",
         "status": "scored"
       },
@@ -1696,7 +1696,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 106170,
+        "stars": 106183,
         "language": "Python",
         "status": "scored"
       },
@@ -1710,7 +1710,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 50828,
+        "stars": 50830,
         "language": "Python",
         "status": "scored"
       },
@@ -1718,7 +1718,7 @@
         "full_name": "nvidia/physicsnemo",
         "url": "https://github.com/NVIDIA/physicsnemo",
         "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "score": 85.4,
+        "score": 85.5,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1726,7 +1726,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 4034,
+        "stars": 4092,
         "language": "Python",
         "status": "scored"
       },
@@ -1740,7 +1740,7 @@
           "\u26a0\ufe0f Might be abandoned",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 38256,
+        "stars": 38262,
         "language": "Python",
         "status": "scored"
       }
@@ -1756,7 +1756,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc CC-BY-4.0 licensed"
         ],
-        "stars": 403986,
+        "stars": 403992,
         "language": "Python",
         "status": "scored"
       },
@@ -1783,7 +1783,7 @@
         "flags": [
           "\ud83d\udcdc CC0-1.0 licensed"
         ],
-        "stars": 555144,
+        "stars": 555233,
         "language": null,
         "status": "scored"
       },
@@ -1813,7 +1813,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 214670,
+        "stars": 214688,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1827,7 +1827,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 196248,
+        "stars": 196518,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1841,7 +1841,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 66088,
+        "stars": 66157,
         "language": "Python",
         "status": "scored"
       }
@@ -1873,7 +1873,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 347717,
+        "stars": 347771,
         "language": null,
         "status": "scored"
       },
@@ -1903,7 +1903,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 127168,
+        "stars": 127170,
         "language": "C++",
         "status": "scored"
       },
@@ -1917,7 +1917,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 181724,
+        "stars": 181729,
         "language": "Dart",
         "status": "scored"
       }
@@ -1927,7 +1927,7 @@
         "full_name": "bittersecurity/decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
-        "score": 93.3,
+        "score": 93.4,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1935,7 +1935,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 20407,
+        "stars": 20510,
         "language": "Python",
         "status": "scored"
       },
@@ -1948,7 +1948,7 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 15558,
+        "stars": 15672,
         "language": "Python",
         "status": "scored"
       }
