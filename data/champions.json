@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23 06:03 UTC",
+  "generated_at": "2026-12-23 13:52 UTC",
   "stats": {
-    "total": 122,
-    "scored": 120,
+    "total": 125,
+    "scored": 123,
     "pending": 0,
     "from_x": 0
   },
@@ -30,9 +30,9 @@
         "ui",
         "webui"
       ],
-      "stars": 161793,
-      "forks": 23455,
-      "open_issues": 233,
+      "stars": 161833,
+      "forks": 23459,
+      "open_issues": 299,
       "license": "Other",
       "homepage": "https://openwebui.com",
       "archived": 0,
@@ -58,8 +58,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2670913,
-      "enriched_at": 1798005735.598374,
+      "first_seen": 1798033833.8813617,
+      "enriched_at": 1798033869.1784477,
       "error": null
     },
     {
@@ -86,14 +86,14 @@
         "web-crawling",
         "web-scraping"
       ],
-      "stars": 89324,
-      "forks": 9360,
-      "open_issues": 443,
+      "stars": 89345,
+      "forks": 9368,
+      "open_issues": 452,
       "license": "Apache-2.0",
       "homepage": "https://crawl4ai.com/signin/?ref=github-about",
       "archived": 0,
       "created_at": "2024-05-09T09:48:50Z",
-      "pushed_at": "2026-12-22T20:21:53Z",
+      "pushed_at": "2026-12-23T12:37:57Z",
       "category": "scraping-data",
       "score": 99.7,
       "breakdown": {
@@ -114,8 +114,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2688167,
-      "enriched_at": 1798005736.5366993,
+      "first_seen": 1798033833.8830216,
+      "enriched_at": 1798033870.2696948,
       "error": null
     },
     {
@@ -145,14 +145,14 @@
         "trade",
         "trading"
       ],
-      "stars": 45335,
-      "forks": 9067,
-      "open_issues": 850,
+      "stars": 45345,
+      "forks": 9070,
+      "open_issues": 851,
       "license": "MIT",
       "homepage": "https://docs.ccxt.com",
       "archived": 0,
       "created_at": "2017-05-14T15:41:56Z",
-      "pushed_at": "2026-12-23T05:45:26Z",
+      "pushed_at": "2026-12-23T09:10:23Z",
       "category": "apis",
       "score": 98.2,
       "breakdown": {
@@ -173,8 +173,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2980225,
-      "enriched_at": 1798005754.180551,
+      "first_seen": 1798033833.9112694,
+      "enriched_at": 1798033888.16516,
       "error": null
     },
     {
@@ -195,18 +195,18 @@
         "quantitative-finance",
         "trading"
       ],
-      "stars": 42624,
-      "forks": 6763,
-      "open_issues": 83,
+      "stars": 42867,
+      "forks": 6780,
+      "open_issues": 94,
       "license": "MIT",
       "homepage": "https://vibetrading.wiki/",
       "archived": 0,
       "created_at": "2026-04-01T09:52:20Z",
       "pushed_at": "2026-12-23T03:35:59Z",
       "category": "ai-agents",
-      "score": 97.7,
+      "score": 97.8,
       "breakdown": {
-        "popularity": 23.1,
+        "popularity": 23.2,
         "freshness": 20.0,
         "maintenance": 15.0,
         "community": 9.6,
@@ -223,8 +223,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1798005689.7253072,
-      "enriched_at": 1798005765.2941275,
+      "first_seen": 1798033848.5886166,
+      "enriched_at": 1798033900.2476094,
       "error": null
     },
     {
@@ -249,14 +249,14 @@
         "universal",
         "vercel"
       ],
-      "stars": 144144,
-      "forks": 32199,
-      "open_issues": 4333,
+      "stars": 144152,
+      "forks": 32206,
+      "open_issues": 4334,
       "license": "MIT",
       "homepage": "https://nextjs.org",
       "archived": 0,
       "created_at": "2016-10-05T23:32:51Z",
-      "pushed_at": "2026-12-23T05:18:55Z",
+      "pushed_at": "2026-12-23T13:50:57Z",
       "category": "web-dev",
       "score": 95.0,
       "breakdown": {
@@ -277,8 +277,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.273361,
-      "enriched_at": 1798005738.9545271,
+      "first_seen": 1798033833.8867443,
+      "enriched_at": 1798033872.931125,
       "error": null
     },
     {
@@ -297,14 +297,14 @@
         "python",
         "tensor"
       ],
-      "stars": 106272,
-      "forks": 30377,
-      "open_issues": 19563,
+      "stars": 106284,
+      "forks": 30378,
+      "open_issues": 19590,
       "license": "Other",
       "homepage": "https://pytorch.org",
       "archived": 0,
       "created_at": "2016-08-13T05:26:41Z",
-      "pushed_at": "2026-12-23T06:01:55Z",
+      "pushed_at": "2026-12-23T13:48:54Z",
       "category": "data-ml",
       "score": 95.0,
       "breakdown": {
@@ -325,8 +325,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2785563,
-      "enriched_at": 1798005742.514948,
+      "first_seen": 1798033833.8914201,
+      "enriched_at": 1798033876.814094,
       "error": null
     },
     {
@@ -350,14 +350,14 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 22766,
-      "forks": 3862,
-      "open_issues": 84,
+      "stars": 22924,
+      "forks": 3898,
+      "open_issues": 91,
       "license": "Apache-2.0",
       "homepage": "https://decepticon.red",
       "archived": 0,
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-23T03:20:48Z",
+      "pushed_at": "2026-12-23T08:40:03Z",
       "category": "security",
       "score": 93.8,
       "breakdown": {
@@ -378,8 +378,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1798005689.7403152,
-      "enriched_at": 1798005772.6664617,
+      "first_seen": 1798033848.6019053,
+      "enriched_at": 1798033909.245902,
       "error": null
     },
     {
@@ -400,8 +400,8 @@
         "vim",
         "zsh"
       ],
-      "stars": 85056,
-      "forks": 3133,
+      "stars": 85064,
+      "forks": 3134,
       "open_issues": 337,
       "license": "MIT",
       "homepage": "https://junegunn.github.io/fzf/",
@@ -428,8 +428,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.271418,
-      "enriched_at": 1798005737.9453075,
+      "first_seen": 1798033833.8853226,
+      "enriched_at": 1798033871.8242803,
       "error": null
     },
     {
@@ -460,14 +460,14 @@
         "workflow",
         "workflow-automation"
       ],
-      "stars": 215018,
-      "forks": 61944,
-      "open_issues": 1166,
+      "stars": 215044,
+      "forks": 61948,
+      "open_issues": 1139,
       "license": "Other",
       "homepage": "https://n8n.io",
       "archived": 0,
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-23T05:42:27Z",
+      "pushed_at": "2026-12-23T13:50:13Z",
       "category": "automation",
       "score": 90.0,
       "breakdown": {
@@ -486,8 +486,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2767625,
-      "enriched_at": 1798005741.605555,
+      "first_seen": 1798033833.8899581,
+      "enriched_at": 1798033875.7234783,
       "error": null
     },
     {
@@ -504,14 +504,14 @@
         "pytorch",
         "stable-diffusion"
       ],
-      "stars": 152586,
-      "forks": 18427,
-      "open_issues": 5940,
+      "stars": 152662,
+      "forks": 18442,
+      "open_issues": 5941,
       "license": "GPL-3.0",
       "homepage": "https://www.comfy.org/",
       "archived": 0,
       "created_at": "2023-01-17T03:15:56Z",
-      "pushed_at": "2026-12-23T03:31:34Z",
+      "pushed_at": "2026-12-23T13:31:19Z",
       "category": "ai-media",
       "score": 90.0,
       "breakdown": {
@@ -530,8 +530,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2444086,
-      "enriched_at": 1798005723.272996,
+      "first_seen": 1798033833.8581772,
+      "enriched_at": 1798033856.0449557,
       "error": null
     },
     {
@@ -550,14 +550,14 @@
         "react",
         "react-native"
       ],
-      "stars": 127220,
+      "stars": 127223,
       "forks": 25522,
-      "open_issues": 1731,
+      "open_issues": 1738,
       "license": "MIT",
       "homepage": "https://reactnative.dev",
       "archived": 0,
       "created_at": "2015-01-09T18:10:16Z",
-      "pushed_at": "2026-12-23T05:41:18Z",
+      "pushed_at": "2026-12-23T13:35:28Z",
       "category": "mobile",
       "score": 88.0,
       "breakdown": {
@@ -576,8 +576,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.2759156,
-      "enriched_at": 1798005741.1468103,
+      "first_seen": 1798033833.8891532,
+      "enriched_at": 1798033875.159169,
       "error": null
     },
     {
@@ -599,7 +599,7 @@
         "trading-mcp",
         "trading-strategies"
       ],
-      "stars": 5425,
+      "stars": 5426,
       "forks": 1045,
       "open_issues": 7,
       "license": "MIT",
@@ -626,8 +626,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.3012705,
-      "enriched_at": 1798005756.1498823,
+      "first_seen": 1798033833.9147186,
+      "enriched_at": 1798033890.2106717,
       "error": null
     },
     {
@@ -643,9 +643,9 @@
         "list",
         "resource"
       ],
-      "stars": 404209,
-      "forks": 67392,
-      "open_issues": 213,
+      "stars": 404224,
+      "forks": 67394,
+      "open_issues": 222,
       "license": "CC-BY-4.0",
       "homepage": "https://ebookfoundation.github.io/free-programming-books/",
       "archived": 0,
@@ -669,8 +669,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.284804,
-      "enriched_at": 1798005745.8202705,
+      "first_seen": 1798033833.8973153,
+      "enriched_at": 1798033880.2071474,
       "error": null
     },
     {
@@ -691,14 +691,14 @@
         "vulkan",
         "wgpu"
       ],
-      "stars": 15819,
-      "forks": 2634,
-      "open_issues": 358,
+      "stars": 15883,
+      "forks": 2639,
+      "open_issues": 367,
       "license": "Other",
       "homepage": "https://playhorizon.dev",
       "archived": 0,
       "created_at": "2026-10-03T17:08:48Z",
-      "pushed_at": "2026-12-23T05:59:58Z",
+      "pushed_at": "2026-12-23T13:50:48Z",
       "category": "games",
       "score": 84.6,
       "breakdown": {
@@ -717,8 +717,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1798005689.7464108,
-      "enriched_at": 1798005775.672013,
+      "first_seen": 1798033848.6083984,
+      "enriched_at": 1798033913.0724225,
       "error": null
     },
     {
@@ -736,8 +736,8 @@
         "lip-sync",
         "lipsync"
       ],
-      "stars": 31242,
-      "forks": 5115,
+      "stars": 31254,
+      "forks": 5120,
       "open_issues": 0,
       "license": "Other",
       "homepage": "https://facefusion.io",
@@ -762,8 +762,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798005683.255417,
-      "enriched_at": 1798005730.795183,
+      "first_seen": 1798033833.8725147,
+      "enriched_at": 1798033864.1864433,
       "error": null
     }
   ],
@@ -781,7 +781,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 144144,
+        "stars": 144152,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -797,7 +797,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 123652,
+        "stars": 123696,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -811,7 +811,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 84859,
+        "stars": 84942,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -825,7 +825,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 251602,
+        "stars": 251608,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -839,7 +839,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 175473,
+        "stars": 175552,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -853,7 +853,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 132564,
+        "stars": 132718,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -861,14 +861,14 @@
         "full_name": "ray-lea/argus",
         "url": "https://github.com/Ray-lea/Argus",
         "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "score": 86.2,
+        "score": 86.3,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 33303,
+        "stars": 33975,
         "language": "Rust",
         "status": "scored"
       },
@@ -876,7 +876,7 @@
         "full_name": "fastrepl/anarlog",
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "score": 86.1,
+        "score": 86.2,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -884,7 +884,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 13392,
+        "stars": 13592,
         "language": "Rust",
         "status": "scored"
       },
@@ -912,7 +912,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 54750,
+        "stars": 54775,
         "language": "TypeScript",
         "status": "scored"
       }
@@ -930,7 +930,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 161793,
+        "stars": 161833,
         "language": "Svelte",
         "status": "scored"
       },
@@ -946,7 +946,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 191112,
+        "stars": 191165,
         "language": "Go",
         "status": "scored"
       },
@@ -962,7 +962,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 140297,
+        "stars": 140354,
         "language": "C++",
         "status": "scored"
       },
@@ -976,7 +976,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 151114,
+        "stars": 151132,
         "language": "Python",
         "status": "scored"
       },
@@ -990,7 +990,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 23801,
+        "stars": 23870,
         "language": "Rust",
         "status": "scored"
       },
@@ -1004,7 +1004,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 188681,
+        "stars": 188684,
         "language": "Python",
         "status": "scored"
       },
@@ -1018,7 +1018,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 75241,
+        "stars": 75333,
         "language": "HTML",
         "status": "scored"
       },
@@ -1032,7 +1032,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 12632,
+        "stars": 12769,
         "language": "Python",
         "status": "scored"
       },
@@ -1061,7 +1061,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 16365,
+        "stars": 16367,
         "language": "C++",
         "status": "scored"
       }
@@ -1071,7 +1071,7 @@
         "full_name": "hkuds/vibe-trading",
         "url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-        "score": 97.7,
+        "score": 97.8,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1079,7 +1079,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 42624,
+        "stars": 42867,
         "language": "Python",
         "status": "scored"
       },
@@ -1095,7 +1095,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 60104,
+        "stars": 60230,
         "language": "Go",
         "status": "scored"
       },
@@ -1111,7 +1111,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 124149,
+        "stars": 124183,
         "language": "Python",
         "status": "scored"
       },
@@ -1125,7 +1125,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 54324,
+        "stars": 54556,
         "language": "Python",
         "status": "scored"
       },
@@ -1139,7 +1139,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 62151,
+        "stars": 62165,
         "language": "Python",
         "status": "scored"
       },
@@ -1153,7 +1153,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 355633,
+        "stars": 355912,
         "language": "Shell",
         "status": "scored"
       },
@@ -1167,7 +1167,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 50869,
+        "stars": 50876,
         "language": "Ruby",
         "status": "scored"
       },
@@ -1182,7 +1182,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5764,
+        "stars": 5766,
         "language": "Python",
         "status": "scored"
       },
@@ -1190,13 +1190,13 @@
         "full_name": "nvidia/noca",
         "url": "https://github.com/NVIDIA/NOCA",
         "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "score": 79.2,
+        "score": 79.4,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 9408,
+        "stars": 10285,
         "language": "Python",
         "status": "scored"
       },
@@ -1210,7 +1210,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 7592,
+        "stars": 7733,
         "language": "HTML",
         "status": "scored"
       }
@@ -1228,7 +1228,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 89324,
+        "stars": 89345,
         "language": "Python",
         "status": "scored"
       },
@@ -1244,7 +1244,7 @@
           "\ud83d\udcdc BSD-3-Clause licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 110301,
+        "stars": 110347,
         "language": "Python",
         "status": "scored"
       },
@@ -1258,7 +1258,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 223202,
+        "stars": 223312,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1273,7 +1273,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 33213,
+        "stars": 33218,
         "language": "Python",
         "status": "scored"
       },
@@ -1287,7 +1287,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 103197,
+        "stars": 103244,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1303,7 +1303,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 18673,
+        "stars": 18674,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1317,7 +1317,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 65998,
+        "stars": 65997,
         "language": "Python",
         "status": "scored"
       },
@@ -1331,7 +1331,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 26824,
+        "stars": 26825,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1375,7 +1375,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 85056,
+        "stars": 85064,
         "language": "Go",
         "status": "scored"
       },
@@ -1390,7 +1390,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 47741,
+        "stars": 47750,
         "language": "Go",
         "status": "scored"
       },
@@ -1405,7 +1405,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 90840,
+        "stars": 90899,
         "language": "Rust",
         "status": "scored"
       },
@@ -1419,7 +1419,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 100883,
+        "stars": 101230,
         "language": "Python",
         "status": "scored"
       },
@@ -1433,7 +1433,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 61950,
+        "stars": 61960,
         "language": "Rust",
         "status": "scored"
       },
@@ -1447,7 +1447,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 75484,
+        "stars": 75495,
         "language": "PHP",
         "status": "scored"
       },
@@ -1455,13 +1455,13 @@
         "full_name": "danieldaeschle/rusty-teams",
         "url": "https://github.com/danieldaeschle/rusty-teams",
         "description": "A fast, native Microsoft Teams chat client.",
-        "score": 79.4,
+        "score": 79.5,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 3792,
+        "stars": 3816,
         "language": "Rust",
         "status": "scored"
       },
@@ -1469,13 +1469,13 @@
         "full_name": "twobirdsfly/hentai-park",
         "url": "https://github.com/twobirdsfly/Hentai-Park",
         "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "score": 77.3,
+        "score": 77.5,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 24533,
+        "stars": 24768,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1483,13 +1483,13 @@
         "full_name": "anomalyco/blood",
         "url": "https://github.com/anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
-        "score": 73.4,
-        "verdict": "\ud83e\udd47 Excellent",
+        "score": 69.2,
+        "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 4606,
+        "stars": 5765,
         "language": "C",
         "status": "scored"
       },
@@ -1497,13 +1497,13 @@
         "full_name": "clickhouse/libcbench",
         "url": "https://github.com/ClickHouse/libcBench",
         "description": "A benchmark for libc string/memory functions.",
-        "score": 55.2,
+        "score": 55.7,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 10,
+        "stars": 13,
         "language": "JavaScript",
         "status": "scored"
       }
@@ -1519,7 +1519,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 31242,
+        "stars": 31254,
         "language": "Python",
         "status": "scored"
       },
@@ -1527,13 +1527,13 @@
         "full_name": "google/gnm",
         "url": "https://github.com/google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "score": 79.8,
+        "score": 79.9,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 8440,
+        "stars": 8744,
         "language": "Python",
         "status": "scored"
       },
@@ -1547,7 +1547,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 17783,
+        "stars": 17785,
         "language": "Python",
         "status": "scored"
       },
@@ -1560,7 +1560,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 12963,
+        "stars": 12965,
         "language": "Python",
         "status": "scored"
       },
@@ -1573,7 +1573,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 19870,
+        "stars": 19891,
         "language": "Python",
         "status": "scored"
       },
@@ -1586,7 +1586,7 @@
         "flags": [
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 32614,
+        "stars": 32828,
         "language": "Python",
         "status": "scored"
       },
@@ -1600,7 +1600,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 463,
+        "stars": 464,
         "language": "C",
         "status": "scored"
       },
@@ -1608,14 +1608,14 @@
         "full_name": "cyranohelp/cyrano",
         "url": "https://github.com/cyranohelp/cyrano",
         "description": "Dead-simple tech support for your parents",
-        "score": 60.5,
+        "score": 61.0,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 7,
+        "stars": 9,
         "language": "Rust",
         "status": "scored"
       },
@@ -1632,20 +1632,6 @@
         "stars": 27380,
         "language": "Python",
         "status": "scored"
-      },
-      {
-        "full_name": "scottvr/vizbin",
-        "url": "https://github.com/scottvr/vizbin",
-        "description": "Take a blob. Pretend it is an image. Vary the lie until the truth starts to show. Widths are hypotheses, vizbin is your visual stride spectrometer.",
-        "score": 49.5,
-        "verdict": "\ud83e\udd49 Decent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udeab No license \u2014 careful using this commercially"
-        ],
-        "stars": 4,
-        "language": "Python",
-        "status": "scored"
       }
     ],
     "ai-media": [
@@ -1659,7 +1645,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc GPL-3.0 licensed"
         ],
-        "stars": 152586,
+        "stars": 152662,
         "language": "Python",
         "status": "scored"
       },
@@ -1674,7 +1660,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 165480,
+        "stars": 165483,
         "language": "Python",
         "status": "scored"
       },
@@ -1687,7 +1673,7 @@
         "flags": [
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 11805,
+        "stars": 11809,
         "language": "Python",
         "status": "scored"
       },
@@ -1703,7 +1689,7 @@
           "\ud83d\udcdc MPL-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 46356,
+        "stars": 46357,
         "language": "Python",
         "status": "scored"
       },
@@ -1716,7 +1702,7 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 39747,
+        "stars": 39757,
         "language": "Python",
         "status": "scored"
       },
@@ -1747,7 +1733,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5425,
+        "stars": 5426,
         "language": "Python",
         "status": "scored"
       },
@@ -1761,7 +1747,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 348922,
+        "stars": 349025,
         "language": null,
         "status": "scored"
       },
@@ -1775,7 +1761,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 20900,
+        "stars": 20901,
         "language": "C#",
         "status": "scored"
       },
@@ -1791,7 +1777,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 1375,
+        "stars": 1385,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1799,7 +1785,7 @@
         "full_name": "mr-karan/paraph",
         "url": "https://github.com/mr-karan/paraph",
         "description": "Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.",
-        "score": 76.0,
+        "score": 76.4,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1807,8 +1793,24 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 110,
+        "stars": 130,
         "language": "Rust",
+        "status": "scored"
+      },
+      {
+        "full_name": "cevanos/cedesk",
+        "url": "https://github.com/Cevanos/CeDesk",
+        "description": "Open-source help desk: tickets, email, customer portal, SLAs, automations, campaigns, reports and imports from Zendesk & co. Self-host with Docker. Optional AI agent and live chat via Cevanos.",
+        "score": 74.0,
+        "verdict": "\ud83e\udd47 Excellent",
+        "flags": [
+          "\ud83d\ude80 One-click ready",
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 89,
+        "language": "Python",
         "status": "scored"
       }
     ],
@@ -1825,7 +1827,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 45335,
+        "stars": 45345,
         "language": "Python",
         "status": "scored"
       },
@@ -1839,7 +1841,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 505982,
+        "stars": 506021,
         "language": "Python",
         "status": "scored"
       },
@@ -1847,7 +1849,7 @@
         "full_name": "hyperliquid-dex/hyperliquid-python-sdk",
         "url": "https://github.com/hyperliquid-dex/hyperliquid-python-sdk",
         "description": "SDK for Hyperliquid API trading with Python.",
-        "score": 69.4,
+        "score": 69.5,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\ud83d\udcdc MIT licensed"
@@ -1882,7 +1884,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc CC-BY-4.0 licensed"
         ],
-        "stars": 404209,
+        "stars": 404224,
         "language": "Python",
         "status": "scored"
       },
@@ -1909,7 +1911,7 @@
         "flags": [
           "\ud83d\udcdc CC0-1.0 licensed"
         ],
-        "stars": 557051,
+        "stars": 557252,
         "language": null,
         "status": "scored"
       },
@@ -1923,7 +1925,7 @@
           "\u26a0\ufe0f Might be abandoned",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 14264,
+        "stars": 14267,
         "language": "Python",
         "status": "scored"
       }
@@ -1939,7 +1941,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 215018,
+        "stars": 215044,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1953,7 +1955,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 205765,
+        "stars": 207009,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1967,7 +1969,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 66588,
+        "stars": 66621,
         "language": "Python",
         "status": "scored"
       }
@@ -1985,7 +1987,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 106272,
+        "stars": 106284,
         "language": "Python",
         "status": "scored"
       },
@@ -1999,7 +2001,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 50946,
+        "stars": 50949,
         "language": "Python",
         "status": "scored"
       },
@@ -2013,7 +2015,51 @@
           "\u26a0\ufe0f Might be abandoned",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 38341,
+        "stars": 38352,
+        "language": "Python",
+        "status": "scored"
+      }
+    ],
+    "games": [
+      {
+        "full_name": "horizon-rust/horizon",
+        "url": "https://github.com/horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "score": 84.6,
+        "verdict": "\ud83e\udd47 Excellent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Other licensed"
+        ],
+        "stars": 15883,
+        "language": "Rust",
+        "status": "scored"
+      },
+      {
+        "full_name": "xyproto/tinyhat",
+        "url": "https://github.com/xyproto/tinyhat",
+        "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
+        "score": 66.9,
+        "verdict": "\ud83e\udd48 Solid",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc BSD-3-Clause licensed"
+        ],
+        "stars": 337,
+        "language": "C",
+        "status": "scored"
+      },
+      {
+        "full_name": "darshi1337/chopstick-rl",
+        "url": "https://github.com/darshi1337/chopstick-rl",
+        "description": "Open Unity + Gymnasium environment for training custom RL agents to catch a Starship Super Heavy-class booster with Mechazilla-style arms.",
+        "score": 52.6,
+        "verdict": "\ud83e\udd49 Decent",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Other licensed"
+        ],
+        "stars": 5,
         "language": "Python",
         "status": "scored"
       }
@@ -2029,7 +2075,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 127220,
+        "stars": 127223,
         "language": "C++",
         "status": "scored"
       },
@@ -2043,7 +2089,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 181775,
+        "stars": 181780,
         "language": "Dart",
         "status": "scored"
       },
@@ -2056,7 +2102,7 @@
         "flags": [
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 37452,
+        "stars": 37530,
         "language": "Swift",
         "status": "scored"
       }
@@ -2074,7 +2120,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 22766,
+        "stars": 22924,
         "language": "Python",
         "status": "scored"
       },
@@ -2082,14 +2128,14 @@
         "full_name": "openhackai/openhack",
         "url": "https://github.com/openhackai/OpenHack",
         "description": "The #1 Open Source Pentest Harness",
-        "score": 81.9,
+        "score": 82.0,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5184,
+        "stars": 5461,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -2102,38 +2148,8 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 16466,
+        "stars": 16499,
         "language": "Python",
-        "status": "scored"
-      }
-    ],
-    "games": [
-      {
-        "full_name": "horizon-rust/horizon",
-        "url": "https://github.com/horizon-rust/horizon",
-        "description": "Minecraft 26.3 rewritten in Rust.",
-        "score": 84.6,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Other licensed"
-        ],
-        "stars": 15819,
-        "language": "Rust",
-        "status": "scored"
-      },
-      {
-        "full_name": "xyproto/tinyhat",
-        "url": "https://github.com/xyproto/tinyhat",
-        "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
-        "score": 66.3,
-        "verdict": "\ud83e\udd48 Solid",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc BSD-3-Clause licensed"
-        ],
-        "stars": 280,
-        "language": "C",
         "status": "scored"
       }
     ],
