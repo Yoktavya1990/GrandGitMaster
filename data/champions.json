@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 19:59 UTC",
+  "generated_at": "2026-12-30 06:31 UTC",
   "stats": {
     "total": 114,
     "scored": 111,
@@ -30,14 +30,14 @@
         "ui",
         "webui"
       ],
-      "stars": 162444,
-      "forks": 23523,
-      "open_issues": 322,
+      "stars": 162492,
+      "forks": 23528,
+      "open_issues": 317,
       "license": "Other",
       "homepage": "https://openwebui.com",
       "archived": 0,
       "created_at": "2023-10-06T22:08:27Z",
-      "pushed_at": "2026-12-29T19:51:57Z",
+      "pushed_at": "2026-12-30T05:12:34Z",
       "category": "llm-tools",
       "score": 100.0,
       "breakdown": {
@@ -58,8 +58,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4192653,
-      "enriched_at": 1798574337.911568,
+      "first_seen": 1798612221.118315,
+      "enriched_at": 1798612255.9550962,
       "error": null
     },
     {
@@ -86,9 +86,9 @@
         "web-crawling",
         "web-scraping"
       ],
-      "stars": 89570,
-      "forks": 9435,
-      "open_issues": 496,
+      "stars": 89586,
+      "forks": 9450,
+      "open_issues": 510,
       "license": "Apache-2.0",
       "homepage": "https://crawl4ai.com/signin/?ref=github-about",
       "archived": 0,
@@ -114,8 +114,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4206612,
-      "enriched_at": 1798574339.2298381,
+      "first_seen": 1798612221.1198795,
+      "enriched_at": 1798612256.7513943,
       "error": null
     },
     {
@@ -145,14 +145,14 @@
         "trade",
         "trading"
       ],
-      "stars": 45413,
-      "forks": 9087,
-      "open_issues": 919,
+      "stars": 45421,
+      "forks": 9091,
+      "open_issues": 924,
       "license": "MIT",
       "homepage": "https://docs.ccxt.com",
       "archived": 0,
       "created_at": "2017-05-14T15:41:56Z",
-      "pushed_at": "2026-12-29T13:19:00Z",
+      "pushed_at": "2026-12-29T21:32:16Z",
       "category": "apis",
       "score": 98.2,
       "breakdown": {
@@ -173,8 +173,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4463613,
-      "enriched_at": 1798574362.008228,
+      "first_seen": 1798612221.1482973,
+      "enriched_at": 1798612271.5025964,
       "error": null
     },
     {
@@ -195,14 +195,14 @@
         "quantitative-finance",
         "trading"
       ],
-      "stars": 44825,
+      "stars": 44910,
       "forks": 6999,
-      "open_issues": 147,
+      "open_issues": 141,
       "license": "MIT",
       "homepage": "https://vibetrading.wiki/",
       "archived": 0,
       "created_at": "2026-04-01T09:52:20Z",
-      "pushed_at": "2026-12-29T17:57:23Z",
+      "pushed_at": "2026-12-30T06:17:34Z",
       "category": "ai-agents",
       "score": 97.9,
       "breakdown": {
@@ -223,8 +223,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1798574318.2316866,
-      "enriched_at": 1798574386.6887457,
+      "first_seen": 1798612226.7946851,
+      "enriched_at": 1798612288.0256627,
       "error": null
     },
     {
@@ -249,14 +249,14 @@
         "universal",
         "vercel"
       ],
-      "stars": 144186,
-      "forks": 32188,
-      "open_issues": 4413,
+      "stars": 144189,
+      "forks": 32179,
+      "open_issues": 4412,
       "license": "MIT",
       "homepage": "https://nextjs.org",
       "archived": 0,
       "created_at": "2016-10-05T23:32:51Z",
-      "pushed_at": "2026-12-29T19:34:40Z",
+      "pushed_at": "2026-12-30T04:59:37Z",
       "category": "web-dev",
       "score": 95.0,
       "breakdown": {
@@ -277,8 +277,56 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4242628,
-      "enriched_at": 1798574342.763458,
+      "first_seen": 1798612221.1241064,
+      "enriched_at": 1798612258.903488,
+      "error": null
+    },
+    {
+      "full_name": "pytorch/pytorch",
+      "display_name": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "language": "Python",
+      "topics": [
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "machine-learning",
+        "neural-network",
+        "numpy",
+        "python",
+        "tensor"
+      ],
+      "stars": 106562,
+      "forks": 30419,
+      "open_issues": 20046,
+      "license": "Other",
+      "homepage": "https://pytorch.org",
+      "archived": 0,
+      "created_at": "2016-08-13T05:26:41Z",
+      "pushed_at": "2026-12-30T06:30:10Z",
+      "category": "data-ml",
+      "score": 95.0,
+      "breakdown": {
+        "popularity": 25.0,
+        "freshness": 20.0,
+        "maintenance": 10.0,
+        "community": 10.0,
+        "docs": 15.0,
+        "one_click": 15.0
+      },
+      "verdict": "\ud83d\udc51 Legendary",
+      "flags": [
+        "\ud83d\ude80 One-click ready",
+        "\u2705 Actively maintained",
+        "\ud83d\udcdc Other licensed",
+        "\ud83c\udf31 Beginner friendly"
+      ],
+      "status": "scored",
+      "source": "ingest",
+      "source_ref": "seeds/repos.txt",
+      "first_seen": 1798612221.129102,
+      "enriched_at": 1798612262.006867,
       "error": null
     },
     {
@@ -302,14 +350,14 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 30037,
-      "forks": 5292,
-      "open_issues": 108,
+      "stars": 30834,
+      "forks": 5424,
+      "open_issues": 109,
       "license": "Apache-2.0",
       "homepage": "https://decepticon.red",
       "archived": 0,
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-29T19:34:00Z",
+      "pushed_at": "2026-12-30T05:57:40Z",
       "category": "security",
       "score": 94.7,
       "breakdown": {
@@ -330,8 +378,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "trending",
-      "first_seen": 1798574318.2073147,
-      "enriched_at": 1798574374.5278172,
+      "first_seen": 1798612226.7772157,
+      "enriched_at": 1798612279.809317,
       "error": null
     },
     {
@@ -352,18 +400,18 @@
         "vim",
         "zsh"
       ],
-      "stars": 85112,
-      "forks": 3129,
-      "open_issues": 332,
+      "stars": 85124,
+      "forks": 3130,
+      "open_issues": 333,
       "license": "MIT",
       "homepage": "https://junegunn.github.io/fzf/",
       "archived": 0,
       "created_at": "2013-10-23T16:04:23Z",
       "pushed_at": "2026-12-27T10:07:22Z",
       "category": "devtools",
-      "score": 93.3,
+      "score": 93.4,
       "breakdown": {
-        "popularity": 24.6,
+        "popularity": 24.7,
         "freshness": 20.0,
         "maintenance": 15.0,
         "community": 8.7,
@@ -380,8 +428,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.422806,
-      "enriched_at": 1798574341.2065291,
+      "first_seen": 1798612221.1224043,
+      "enriched_at": 1798612258.0031307,
       "error": null
     },
     {
@@ -412,14 +460,14 @@
         "workflow",
         "workflow-automation"
       ],
-      "stars": 215958,
-      "forks": 62039,
-      "open_issues": 1208,
+      "stars": 216005,
+      "forks": 62044,
+      "open_issues": 1231,
       "license": "Other",
       "homepage": "https://n8n.io",
       "archived": 0,
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-29T19:53:17Z",
+      "pushed_at": "2026-12-30T06:20:48Z",
       "category": "automation",
       "score": 90.0,
       "breakdown": {
@@ -438,8 +486,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4271142,
-      "enriched_at": 1798574346.7562091,
+      "first_seen": 1798612221.127474,
+      "enriched_at": 1798612261.0652945,
       "error": null
     },
     {
@@ -456,14 +504,14 @@
         "pytorch",
         "stable-diffusion"
       ],
-      "stars": 153786,
-      "forks": 18588,
-      "open_issues": 5997,
+      "stars": 153862,
+      "forks": 18604,
+      "open_issues": 6003,
       "license": "GPL-3.0",
       "homepage": "https://www.comfy.org/",
       "archived": 0,
       "created_at": "2023-01-17T03:15:56Z",
-      "pushed_at": "2026-12-29T19:56:06Z",
+      "pushed_at": "2026-12-30T03:54:09Z",
       "category": "ai-media",
       "score": 90.0,
       "breakdown": {
@@ -482,8 +530,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.40115,
-      "enriched_at": 1798574321.7424095,
+      "first_seen": 1798612221.0987458,
+      "enriched_at": 1798612244.6470265,
       "error": null
     },
     {
@@ -504,12 +552,12 @@
       ],
       "stars": 127262,
       "forks": 25538,
-      "open_issues": 1826,
+      "open_issues": 1831,
       "license": "MIT",
       "homepage": "https://reactnative.dev",
       "archived": 0,
       "created_at": "2015-01-09T18:10:16Z",
-      "pushed_at": "2026-12-29T19:50:33Z",
+      "pushed_at": "2026-12-30T03:01:25Z",
       "category": "mobile",
       "score": 88.0,
       "breakdown": {
@@ -528,52 +576,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4264414,
-      "enriched_at": 1798574346.0982773,
-      "error": null
-    },
-    {
-      "full_name": "pandas-dev/pandas",
-      "display_name": "pandas-dev/pandas",
-      "url": "https://github.com/pandas-dev/pandas",
-      "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
-      "language": "Python",
-      "topics": [
-        "alignment",
-        "data-analysis",
-        "data-science",
-        "flexible",
-        "pandas",
-        "python"
-      ],
-      "stars": 51005,
-      "forks": 20954,
-      "open_issues": 1791,
-      "license": "BSD-3-Clause",
-      "homepage": "https://pandas.pydata.org",
-      "archived": 0,
-      "created_at": "2010-08-24T01:37:33Z",
-      "pushed_at": "2026-12-29T16:20:34Z",
-      "category": "data-ml",
-      "score": 86.5,
-      "breakdown": {
-        "popularity": 23.5,
-        "freshness": 20.0,
-        "maintenance": 15.0,
-        "community": 10.0,
-        "docs": 15.0,
-        "one_click": 3.0
-      },
-      "verdict": "\ud83d\udc51 Legendary",
-      "flags": [
-        "\u2705 Actively maintained",
-        "\ud83d\udcdc BSD-3-Clause licensed"
-      ],
-      "status": "scored",
-      "source": "ingest",
-      "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4292738,
-      "enriched_at": 1798574348.878246,
+      "first_seen": 1798612221.1266286,
+      "enriched_at": 1798612260.7034004,
       "error": null
     },
     {
@@ -595,8 +599,8 @@
         "trading-mcp",
         "trading-strategies"
       ],
-      "stars": 5437,
-      "forks": 1046,
+      "stars": 5436,
+      "forks": 1045,
       "open_issues": 8,
       "license": "MIT",
       "homepage": "https://tradingmcp.ai",
@@ -622,8 +626,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4496634,
-      "enriched_at": 1798574364.5681303,
+      "first_seen": 1798612221.151644,
+      "enriched_at": 1798612273.3059835,
       "error": null
     },
     {
@@ -639,9 +643,9 @@
         "wayland",
         "wayland-compositor"
       ],
-      "stars": 29799,
-      "forks": 1410,
-      "open_issues": 405,
+      "stars": 29821,
+      "forks": 1411,
+      "open_issues": 406,
       "license": "GPL-3.0",
       "homepage": "https://niri-wm.github.io/niri/",
       "archived": 0,
@@ -665,8 +669,8 @@
       "status": "scored",
       "source": "scout",
       "source_ref": "hackernews",
-      "first_seen": 1798574319.9202976,
-      "enriched_at": 1798574389.966763,
+      "first_seen": 1798612243.3529437,
+      "enriched_at": 1798612290.9349174,
       "error": null
     },
     {
@@ -682,9 +686,9 @@
         "list",
         "resource"
       ],
-      "stars": 404564,
+      "stars": 404583,
       "forks": 67469,
-      "open_issues": 266,
+      "open_issues": 270,
       "license": "CC-BY-4.0",
       "homepage": "https://ebookfoundation.github.io/free-programming-books/",
       "archived": 0,
@@ -708,8 +712,8 @@
       "status": "scored",
       "source": "ingest",
       "source_ref": "seeds/repos.txt",
-      "first_seen": 1798574307.4336367,
-      "enriched_at": 1798574352.4299304,
+      "first_seen": 1798612221.1346805,
+      "enriched_at": 1798612264.7711911,
       "error": null
     }
   ],
@@ -727,7 +731,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 144186,
+        "stars": 144189,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -743,7 +747,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 124743,
+        "stars": 124774,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -757,7 +761,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 251695,
+        "stars": 251711,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -771,7 +775,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 134976,
+        "stars": 135131,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -787,7 +791,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 15322,
+        "stars": 15384,
         "language": "Rust",
         "status": "scored"
       },
@@ -815,7 +819,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 55220,
+        "stars": 55256,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -829,7 +833,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 55439,
+        "stars": 55503,
         "language": "JavaScript",
         "status": "scored"
       },
@@ -843,7 +847,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 175683,
+        "stars": 176025,
         "language": "Python",
         "status": "scored"
       },
@@ -857,7 +861,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udeab No license \u2014 careful using this commercially"
         ],
-        "stars": 572049,
+        "stars": 572152,
         "language": "Markdown",
         "status": "scored"
       }
@@ -875,7 +879,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 162444,
+        "stars": 162492,
         "language": "Svelte",
         "status": "scored"
       },
@@ -891,7 +895,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 96576,
+        "stars": 96841,
         "language": "Go",
         "status": "scored"
       },
@@ -907,7 +911,7 @@
           "\ud83d\udcdc Other licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 277393,
+        "stars": 277697,
         "language": "Python",
         "status": "scored"
       },
@@ -923,7 +927,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 23626,
+        "stars": 24103,
         "language": "Python",
         "status": "scored"
       },
@@ -939,7 +943,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 191856,
+        "stars": 191898,
         "language": "Go",
         "status": "scored"
       },
@@ -955,7 +959,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 141185,
+        "stars": 141238,
         "language": "C++",
         "status": "scored"
       },
@@ -969,7 +973,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 151327,
+        "stars": 151342,
         "language": "Python",
         "status": "scored"
       },
@@ -983,7 +987,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 188821,
+        "stars": 188823,
         "language": "Python",
         "status": "scored"
       },
@@ -997,7 +1001,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 30847,
+        "stars": 30889,
         "language": "Python",
         "status": "scored"
       },
@@ -1030,7 +1034,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 44825,
+        "stars": 44910,
         "language": "Python",
         "status": "scored"
       },
@@ -1046,7 +1050,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 124650,
+        "stars": 124670,
         "language": "Python",
         "status": "scored"
       },
@@ -1061,7 +1065,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 132844,
+        "stars": 133264,
         "language": "Rust",
         "status": "scored"
       },
@@ -1069,13 +1073,13 @@
         "full_name": "opendatalab/mineru",
         "url": "https://github.com/opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "score": 87.3,
+        "score": 87.4,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 88999,
+        "stars": 89148,
         "language": "Python",
         "status": "scored"
       },
@@ -1089,7 +1093,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 62385,
+        "stars": 62395,
         "language": "Python",
         "status": "scored"
       },
@@ -1103,7 +1107,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 360576,
+        "stars": 361260,
         "language": "Shell",
         "status": "scored"
       },
@@ -1117,7 +1121,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 50949,
+        "stars": 50951,
         "language": "Ruby",
         "status": "scored"
       },
@@ -1132,7 +1136,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5823,
+        "stars": 5826,
         "language": "Python",
         "status": "scored"
       },
@@ -1146,7 +1150,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 14444,
+        "stars": 14635,
         "language": "Python",
         "status": "scored"
       },
@@ -1154,13 +1158,13 @@
         "full_name": "0x0funky/agent-sprite-forge",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "score": 77.1,
+        "score": 77.3,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 12774,
+        "stars": 13664,
         "language": "Python",
         "status": "scored"
       }
@@ -1178,7 +1182,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 89570,
+        "stars": 89586,
         "language": "Python",
         "status": "scored"
       },
@@ -1194,7 +1198,7 @@
           "\ud83d\udcdc BSD-3-Clause licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 110993,
+        "stars": 111033,
         "language": "Python",
         "status": "scored"
       },
@@ -1208,7 +1212,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 225452,
+        "stars": 225631,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1223,7 +1227,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 33267,
+        "stars": 33273,
         "language": "Python",
         "status": "scored"
       },
@@ -1237,7 +1241,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 103816,
+        "stars": 103848,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1253,7 +1257,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 18699,
+        "stars": 18701,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1267,7 +1271,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 66063,
+        "stars": 66068,
         "language": "Python",
         "status": "scored"
       },
@@ -1281,7 +1285,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 26878,
+        "stars": 26882,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1324,7 +1328,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc GPL-3.0 licensed"
         ],
-        "stars": 29799,
+        "stars": 29821,
         "language": "Rust",
         "status": "scored"
       },
@@ -1338,7 +1342,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 16864,
+        "stars": 16930,
         "language": "C++",
         "status": "scored"
       },
@@ -1352,7 +1356,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 31348,
+        "stars": 31354,
         "language": "Python",
         "status": "scored"
       },
@@ -1366,7 +1370,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 11360,
+        "stars": 11469,
         "language": "Python",
         "status": "scored"
       },
@@ -1380,7 +1384,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 17855,
+        "stars": 17856,
         "language": "Python",
         "status": "scored"
       },
@@ -1393,7 +1397,7 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 13011,
+        "stars": 13013,
         "language": "Python",
         "status": "scored"
       },
@@ -1406,50 +1410,50 @@
         "flags": [
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 19967,
+        "stars": 19969,
         "language": "Python",
-        "status": "scored"
-      },
-      {
-        "full_name": "facebookresearch/stem-fission",
-        "url": "https://github.com/facebookresearch/stem-fission",
-        "description": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
-        "score": 64.1,
-        "verdict": "\ud83e\udd48 Solid",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc MIT licensed"
-        ],
-        "stars": 461,
-        "language": "Python",
-        "status": "scored"
-      },
-      {
-        "full_name": "constantterm/gln",
-        "url": "https://github.com/constantterm/gln",
-        "description": null,
-        "score": 59.3,
-        "verdict": "\ud83e\udd48 Solid",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Apache-2.0 licensed"
-        ],
-        "stars": 950,
-        "language": "Lean",
         "status": "scored"
       },
       {
         "full_name": "kpdyer/dualcoll",
         "url": "https://github.com/kpdyer/dualcoll",
         "description": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-        "score": 58.5,
+        "score": 62.2,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 19,
+        "stars": 63,
         "language": "C++",
+        "status": "scored"
+      },
+      {
+        "full_name": "stefanpenner/carnage",
+        "url": "https://github.com/stefanpenner/carnage",
+        "description": "Rustlang \\w Fast Iteration",
+        "score": 59.5,
+        "verdict": "\ud83e\udd48 Solid",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 121,
+        "language": "Rust",
+        "status": "scored"
+      },
+      {
+        "full_name": "stability-ai/generative-models",
+        "url": "https://github.com/Stability-AI/generative-models",
+        "description": "Generative Models by Stability AI",
+        "score": 52.9,
+        "verdict": "\ud83e\udd49 Decent",
+        "flags": [
+          "\u26a0\ufe0f Might be abandoned",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 27387,
+        "language": "Python",
         "status": "scored"
       }
     ],
@@ -1464,7 +1468,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc GPL-3.0 licensed"
         ],
-        "stars": 153786,
+        "stars": 153862,
         "language": "Python",
         "status": "scored"
       },
@@ -1478,7 +1482,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 11903,
+        "stars": 11906,
         "language": "Python",
         "status": "scored"
       },
@@ -1492,7 +1496,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 39859,
+        "stars": 39862,
         "language": "Python",
         "status": "scored"
       },
@@ -1507,7 +1511,7 @@
           "\ud83d\udcdc AGPL-3.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 165536,
+        "stars": 165539,
         "language": "Python",
         "status": "scored"
       },
@@ -1521,7 +1525,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 4519,
+        "stars": 4586,
         "language": "C",
         "status": "scored"
       },
@@ -1561,7 +1565,7 @@
         "full_name": "junegunn/fzf",
         "url": "https://github.com/junegunn/fzf",
         "description": ":cherry_blossom: A command-line fuzzy finder",
-        "score": 93.3,
+        "score": 93.4,
         "verdict": "\ud83d\udc51 Legendary",
         "flags": [
           "\ud83d\ude80 One-click ready",
@@ -1569,7 +1573,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 85112,
+        "stars": 85124,
         "language": "Go",
         "status": "scored"
       },
@@ -1584,7 +1588,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 47900,
+        "stars": 47906,
         "language": "Go",
         "status": "scored"
       },
@@ -1599,7 +1603,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 91688,
+        "stars": 91758,
         "language": "Rust",
         "status": "scored"
       },
@@ -1613,7 +1617,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc AGPL-3.0 licensed"
         ],
-        "stars": 103212,
+        "stars": 103313,
         "language": "Python",
         "status": "scored"
       },
@@ -1627,7 +1631,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 130062,
+        "stars": 130668,
         "language": "Python",
         "status": "scored"
       },
@@ -1641,7 +1645,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Apache-2.0 licensed"
         ],
-        "stars": 61969,
+        "stars": 61981,
         "language": "Rust",
         "status": "scored"
       },
@@ -1655,7 +1659,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 75611,
+        "stars": 75613,
         "language": "PHP",
         "status": "scored"
       }
@@ -1673,7 +1677,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 45413,
+        "stars": 45421,
         "language": "Python",
         "status": "scored"
       },
@@ -1687,7 +1691,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 507129,
+        "stars": 507209,
         "language": "Python",
         "status": "scored"
       },
@@ -1695,13 +1699,13 @@
         "full_name": "kalil0321/reverse-api-engineer",
         "url": "https://github.com/kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "score": 78.8,
+        "score": 78.9,
         "verdict": "\ud83e\udd47 Excellent",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 15308,
+        "stars": 15572,
         "language": "Python",
         "status": "scored"
       },
@@ -1714,7 +1718,7 @@
         "flags": [
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 1961,
+        "stars": 1962,
         "language": "Python",
         "status": "scored"
       },
@@ -1722,7 +1726,7 @@
         "full_name": "venelinkochev/apifinder",
         "url": "https://github.com/venelinkochev/apifinder",
         "description": "A curated, open-source collection of public APIs",
-        "score": 62.7,
+        "score": 59.8,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
@@ -1730,6 +1734,20 @@
         ],
         "stars": 26,
         "language": null,
+        "status": "scored"
+      },
+      {
+        "full_name": "kaiyao-ge/vg-api",
+        "url": "https://github.com/Kaiyao-Ge/vg-api",
+        "description": "An experimental parallel programming language for CPUs and GPUs, with automatic data movement and synchronization.",
+        "score": 55.6,
+        "verdict": "\ud83e\udd48 Solid",
+        "flags": [
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc MIT licensed"
+        ],
+        "stars": 8,
+        "language": "Python",
         "status": "scored"
       }
     ],
@@ -1744,7 +1762,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc CC-BY-4.0 licensed"
         ],
-        "stars": 404564,
+        "stars": 404583,
         "language": "Python",
         "status": "scored"
       },
@@ -1785,7 +1803,7 @@
         "flags": [
           "\ud83d\udcdc CC0-1.0 licensed"
         ],
-        "stars": 560741,
+        "stars": 560988,
         "language": null,
         "status": "scored"
       }
@@ -1802,7 +1820,7 @@
           "\ud83d\udcdc MIT licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 5437,
+        "stars": 5436,
         "language": "Python",
         "status": "scored"
       },
@@ -1816,7 +1834,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 351240,
+        "stars": 351376,
         "language": null,
         "status": "scored"
       },
@@ -1853,6 +1871,22 @@
     ],
     "data-ml": [
       {
+        "full_name": "pytorch/pytorch",
+        "url": "https://github.com/pytorch/pytorch",
+        "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+        "score": 95.0,
+        "verdict": "\ud83d\udc51 Legendary",
+        "flags": [
+          "\ud83d\ude80 One-click ready",
+          "\u2705 Actively maintained",
+          "\ud83d\udcdc Other licensed",
+          "\ud83c\udf31 Beginner friendly"
+        ],
+        "stars": 106562,
+        "language": "Python",
+        "status": "scored"
+      },
+      {
         "full_name": "pandas-dev/pandas",
         "url": "https://github.com/pandas-dev/pandas",
         "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
@@ -1862,21 +1896,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 51005,
-        "language": "Python",
-        "status": "scored"
-      },
-      {
-        "full_name": "pytorch/pytorch",
-        "url": "https://github.com/pytorch/pytorch",
-        "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "score": 80.0,
-        "verdict": "\ud83e\udd47 Excellent",
-        "flags": [
-          "\u2705 Actively maintained",
-          "\ud83d\udcdc Other licensed"
-        ],
-        "stars": 106552,
+        "stars": 51019,
         "language": "Python",
         "status": "scored"
       },
@@ -1890,7 +1910,7 @@
           "\u26a0\ufe0f Might be abandoned",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 38490,
+        "stars": 38501,
         "language": "Python",
         "status": "scored"
       }
@@ -1920,7 +1940,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc BSD-3-Clause licensed"
         ],
-        "stars": 181907,
+        "stars": 181916,
         "language": "Dart",
         "status": "scored"
       },
@@ -1928,13 +1948,13 @@
         "full_name": "shiolabs/namios",
         "url": "https://github.com/shiolabs/namios",
         "description": "Immutable Linux distribution defined by a declarative system file: read-only store, atomic generations, live updates.",
-        "score": 57.8,
+        "score": 57.9,
         "verdict": "\ud83e\udd48 Solid",
         "flags": [
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 36,
+        "stars": 37,
         "language": "Rust",
         "status": "scored"
       }
@@ -1985,7 +2005,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc Other licensed"
         ],
-        "stars": 215958,
+        "stars": 216005,
         "language": "TypeScript",
         "status": "scored"
       },
@@ -1999,7 +2019,7 @@
           "\u2705 Actively maintained",
           "\ud83d\udcdc MIT licensed"
         ],
-        "stars": 222733,
+        "stars": 223950,
         "language": "TypeScript",
         "status": "scored"
       }
@@ -2017,7 +2037,7 @@
           "\ud83d\udcdc Apache-2.0 licensed",
           "\ud83c\udf31 Beginner friendly"
         ],
-        "stars": 30037,
+        "stars": 30834,
         "language": "Python",
         "status": "scored"
       }
